@@ -1,91 +1,132 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Thierno",
+  title: "Junior Data & AI Engineer",
+  description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
+
   social: {
-    email: "your-email@example.com",
-    linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    email: "tchernodawda@gmail.com",
+    linkedin: "https://linkedin.com/in/thiernodaoudaly",
+    github: "https://github.com/thiernodaoudaly",
   },
-  aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+
+  aboutMe: [
+    "Always curious and eager to learn, i'm a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence, Data Science, Mathematics, and Innovation. I constantly seek to challenge myself through complex technical projects and research-oriented work.",
+  ],
+
+  skills: ["Programming", "Machine Learning", "Deep Learning", "Data Engineering", "Cloud Computing", "Mathematics"],
+
+    skillCategories: [
+    {
+      name: "Soft Skills",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
+      skills: ["Teamwork", "Autonomy", "Problem-solving", "Continuous Learning", "Curiosity", "Critical Thinking", "Communication", "Time Management"],
+    },
+    {
+      name: "Artificial Intelligence",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2a2.5 2.5 0 1 1 5 0v.5a.5.5 0 0 0 .5.5h.5a2.5 2.5 0 0 1 0 5h-.5a.5.5 0 0 0-.5.5v5a.5.5 0 0 0 .5.5h.5a2.5 2.5 0 0 1 0 5h-.5a.5.5 0 0 0-.5.5v.5a2.5 2.5 0 0 1-5 0v-.5a.5.5 0 0 0-.5-.5h-.5a2.5 2.5 0 0 1 0-5h.5a.5.5 0 0 0 .5-.5v-5a.5.5 0 0 0-.5-.5h-.5a2.5 2.5 0 0 1 0-5h.5a.5.5 0 0 0 .5-.5z"/></svg>`,
+      skills: ["Generative AI", "NLP", "Machine Learning", "Deep Learning", "Computer Vision", "RAG", "Transformers","LLMs","Multimodal AI"],
+    },
+    {
+      name: "Technologies & Frameworks",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/></svg>`,
+      skills: ["FastAPI", "Django", "Angular", "Streamlit", "Spark", "LangChain", "Docker", "Kafka", "PyTorch", "TensorFlow", "ELK Stack"],
+    },
+    {
+      name: "Programming Languages",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>`,
+      skills: ["Python", "Java", "JavaScript", "SQL"],
+    },
+    {
+      name: "Cloud & DevOps",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9z"/></svg>`,
+      skills: ["AWS", "GCP", "Kubernetes", "CI/CD", "MLOps", "MLflow"],
+    },
+    {
+      name: "Databases",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>`,
+      skills: ["PostgreSQL", "MongoDB", "Neo4j", "ChromaDB", "Trino"],
+    },
+  ],
+  
   projects: [
-    {
-      name: "AI Dev Roundup Newsletter",
+     {
+      name: "Ilam: End-to-end Data Lakehouse platform with agentic intelligence (Orange Senegal)",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Fully open-source, end-to-end Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
+      link: "https://github.com/thiernodaoudaly/ilam.git",
+      skills: ["MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Seet: Multimodal Financial Document Intelligence System (Orange Senegal)",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis",
+      link: "https://github.com/thiernodaoudaly/seet-rag-financial-app.git",
+      skills: ["Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-      name: "ExtensionKit",
+      name: "Graphlens: Data Lineage & Metadata Management (Orange Senegal)",
       description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "Web application for managing and visualizing data table metadata and lineage relationships, backed by a Neo4j graph database",
+      link: "https://github.com/thiernodaoudaly/graphlens.git",
+      skills: ["Django", "Neo4j", "Neomodel","Cypher"],
     },
   ],
-  experience: [
+
+   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "Orange Senegal",
+      title: "Data & AI Engineering Intern",
+      dateRange: "01/2026 - Present",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+      "Designed and implemented a modern end-to-end Data Lakehouse architecture integrating storage, distributed querying, semantic transformation, and orchestration layers.",
+      "Built an open-source stack combining MinIO (immutable object storage), Trino (distributed query engine), dbt (semantic transformation), and Apache Airflow (workflow orchestration).",
+      "Introduced an agentic intelligence layer to move beyond static orchestration, enabling dynamic, adaptive, and resilient data pipeline management.",
+      "Led the development of a custom agentic orchestration framework that monitors pipeline health, detects anomalies, and autonomously adapts execution strategies to ensure reliability and performance.",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "Orange Senegal",
+      title: "AI Engineering Intern",
+      dateRange: "07/2025 - 12/2025",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
+        "Designed and implemented a RAG engine to enable augmented semantic search within the MAXIN mobile application.",
+        "Developed a document ingestion and indexing pipeline integrating storage, parsing, embedding, retrieval, and evaluation components.",
+        "Worked on optimizing retrieval accuracy, document chunking strategies, and evaluation metrics to improve answer relevance and reliability.",
       ],
     },
     {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
+      company: "Orange Senegal",
+      title: "Data Engineering Intern",
+      dateRange: "07/2024 - 11/2024",
       bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Designed and implemented a data lineage web application to manage and visualize database dependencies and metadata across the organization.",
+        "Modeled complex data relationships using a graph database architecture (Neo4j) to ensure data traceability and governance.",
+        "Developed backend logic and graph queries to track data flows, transformations, and interdependencies across systems.",
+        "Built an interactive web interface to enable visualization and exploration of data lineage paths.",
       ],
     },
   ],
+
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
+      school: "Ecole Polytechnique de Thiès (EPT)",
+      degree: "Engineering Degree in Computer Science",
+      dateRange: "Jan 2022 - Jul 2026",
       achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
+        "Strong emphasis on practical projects and internships",
+        "High-level coursework in algorithms, data science, machine learning, and distributed systems",
+        "Activities: academic quiz competitions, fablab manager, student journalism",
       ],
     },
     {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
+      school: "Lycée Scientifique d’Excellence de Diourbel (LSED)",
+      degree: "Scientific Baccalaureate",
+      dateRange: "Jan 2019 - Jul 2021",
       achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
+        "Strong foundation in mathematics and physics",
+        "Selective excellence program",
+        "Activities: academic quiz competitions, athletics",
       ],
     },
   ],
