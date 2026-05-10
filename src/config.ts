@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Thierno",
+  name: "Tcherno",
   title: "Junior Data & AI Engineer",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
@@ -51,21 +51,21 @@ export const siteConfig = {
   
   projects: [
      {
-      name: "Ilam: End-to-end Data Lakehouse platform with agentic intelligence (Orange Senegal)",
+      name: "Ilam: End-to-end Data Lakehouse platform with agentic intelligence",
       description:
         "Fully open-source, end-to-end Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
       link: "https://github.com/thiernodaoudaly/ilam.git",
       skills: ["MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph"],
     },
     {
-      name: "Seet: Multimodal Financial Document Intelligence System (Orange Senegal)",
+      name: "Seet: Multimodal Financial Document Intelligence System",
       description:
         "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis",
       link: "https://github.com/thiernodaoudaly/seet-rag-financial-app.git",
       skills: ["Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-      name: "Graphlens: Data Lineage & Metadata Management (Orange Senegal)",
+      name: "Graphlens: Data Lineage & Metadata Management Web Application",
       description:
         "Web application for managing and visualizing data table metadata and lineage relationships, backed by a Neo4j graph database",
       link: "https://github.com/thiernodaoudaly/graphlens.git",
@@ -120,7 +120,7 @@ export const siteConfig = {
       ],
     },
     {
-      school: "Lycée Scientifique d’Excellence de Diourbel (LSED)",
+      school: "Lycée Scientifique d’Excellence (LSED)",
       degree: "Scientific Baccalaureate",
       dateRange: "Jan 2019 - Jul 2021",
       achievements: [
