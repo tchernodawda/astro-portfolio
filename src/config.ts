@@ -20,7 +20,7 @@ export const siteConfig = {
     {
       name: "Soft Skills",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
-      skills: ["Teamwork", "Autonomy", "Problem-solving", "Continuous Learning", "Communication", "Time Management"],
+      skills: ["Teamwork", "Continuous Learning", "Autonomy", "Problem-solving", "Communication", "Time Management"],
     },
     {
       name: "Artificial Intelligence",
@@ -30,7 +30,7 @@ export const siteConfig = {
     {
       name: "Technologies & Frameworks",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/></svg>`,
-      skills: ["FastAPI", "Django", "Angular", "Streamlit", "Spark", "LangChain", "Docker", "Kafka", "PyTorch", "TensorFlow", "ELK Stack"],
+      skills: ["FastAPI", "Django", "Angular", "Streamlit", "Spark", "LangChain", "PyTorch", "TensorFlow", "ELK Stack"],
     },
     {
       name: "Programming Languages",
