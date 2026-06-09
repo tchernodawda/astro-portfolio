@@ -20,12 +20,12 @@ export const siteConfig = {
     {
       name: "Soft Skills",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
-      skills: ["Teamwork", "Autonomy", "Problem-solving", "Continuous Learning", "Curiosity", "Critical Thinking", "Communication", "Time Management"],
+      skills: ["Teamwork", "Autonomy", "Problem-solving", "Continuous Learning", "Communication", "Time Management"],
     },
     {
       name: "Artificial Intelligence",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 2a2.5 2.5 0 1 1 5 0v.5a.5.5 0 0 0 .5.5h.5a2.5 2.5 0 0 1 0 5h-.5a.5.5 0 0 0-.5.5v5a.5.5 0 0 0 .5.5h.5a2.5 2.5 0 0 1 0 5h-.5a.5.5 0 0 0-.5.5v.5a2.5 2.5 0 0 1-5 0v-.5a.5.5 0 0 0-.5-.5h-.5a2.5 2.5 0 0 1 0-5h.5a.5.5 0 0 0 .5-.5v-5a.5.5 0 0 0-.5-.5h-.5a2.5 2.5 0 0 1 0-5h.5a.5.5 0 0 0 .5-.5z"/></svg>`,
-      skills: ["Generative AI", "NLP", "Machine Learning", "Deep Learning", "Computer Vision", "RAG", "Transformers","LLMs","Multimodal AI"],
+      skills: ["NLP","RAG", "LLMs", "Machine Learning", "Deep Learning", "Computer Vision", "Multimodal AI"],
     },
     {
       name: "Technologies & Frameworks",
