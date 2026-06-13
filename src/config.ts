@@ -177,6 +177,18 @@ export const siteConfig = {
         cover: "/books/soufi.jpg",
         note: "A profound novel that explores the transformative power of love, spirituality, and the teachings of Rumi.",
       },
+      {
+        title: "La guérison des âmes",
+        author: "Ibn Jawzi",
+        cover: "/books/la-guerison-des-ames.jpg",
+        note: "A spiritual guide to healing the soul and finding inner peace through Islamic teachings and practices.",
+      },
+      {
+        title: "Vents d'est, vents d'ouest",
+        author: "Pearl S. Buck",
+        cover: "/books/ventsdestventsdouest.jpg",
+        note: "A poignant exploration of cultural identity, family dynamics, and the clash between tradition and modernity in a rapidly changing world.",
+      },
     ],
     photos: [
       {
