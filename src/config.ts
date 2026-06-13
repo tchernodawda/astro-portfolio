@@ -186,18 +186,18 @@ export const siteConfig = {
       {
         title: "Vents d'est, vents d'ouest",
         author: "Pearl S. Buck",
-        cover: "/books/ventsdestventsdouest.jpg",
+        cover: "/books/ventsestventsouest.jpg",
         note: "A poignant exploration of cultural identity, family dynamics, and the clash between tradition and modernity in a rapidly changing world.",
       },
     ],
     photos: [
       {
-        src: "/photos/photo1.jpg", 
-        caption: "Dakar, Sénégal",
+        src: "https://i.pinimg.com/736x/53/8d/93/538d9300516390ca63f4807ad11c1870.jpg",
+        caption: "Corniche ouest de Dakar, Sénégal",
       },
       {
-        src: "/photos/photo2.jpg",
-        caption: "Un moment capturé",
+        src: "https://i.pinimg.com/736x/5d/4a/4d/5d4a4d7d55b7fe3094a2271867341202.jpg",
+        caption: "Ecole normale de Dakar, Sénégal",
       },
     ],
   },
