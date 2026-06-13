@@ -16,7 +16,7 @@ export const siteConfig = {
 
   skills: ["Programming", "Machine Learning", "Deep Learning", "Data Engineering", "Cloud Computing", "Mathematics"],
 
-  skillsIntro: "My expertise is built through hands-on projects, professional internships, certifications, and continuous learning. Every technology presented here has been used in real-world environments, enabling me to design solutions, tackle complex challenges, and strengthen my practical knowledge across software engineering, artificial intelligence, data science, cloud computing, and DevOps practices.",
+  skillsIntro: "My expertise is built through hands-on academic projects, professional internships, and certifications. Every technology presented here has been used in real-world environments, enabling me to design solutions and strengthen my practical knowledge.",
 
   skillCategories: [
     {
