@@ -150,7 +150,7 @@ export const siteConfig = {
       {
         title: "Des souris et des hommes",
         author: "John Steinbeck",
-        cover: "/books/dessourisetdeshommes.jpg",
+        cover: "/books/sourisethommes.jpg",
         note: "Une histoire poignante d'amitié et de rêves brisés pendant la Grande Dépression.",
       },
       {
