@@ -14,7 +14,7 @@ export const siteConfig = {
     "Always curious and eager to learn, i'm a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence, Data Science, Mathematics, and Innovation. I constantly seek to challenge myself through complex technical projects and research-oriented work.",
   ],
 
-  skills: ["Programming", "Machine Learning", "Deep Learning", "Data Engineering", "Cloud Computing", "Mathematics"],
+  skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "Data Engineering", "Cloud Computing", "Research",],
 
   skillsIntro: "My expertise is built through hands-on academic projects, professional internships, and certifications. Every technology presented here has been used in real-world environments, enabling me to design solutions and strengthen my practical knowledge.",
 
