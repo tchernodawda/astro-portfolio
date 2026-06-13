@@ -32,7 +32,7 @@ export const siteConfig = {
     {
       name: "Technologies & Frameworks",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/></svg>`,
-      skills: ["FastAPI", "Django", "Angular", "Streamlit", "Spark", "LangChain", "PyTorch", "TensorFlow"],
+      skills: ["FastAPI", "Django", "Angular", "Streamlit", "React", "LangChain", "PyTorch", "TensorFlow"],
     },
     {
       name: "Programming Languages",
@@ -47,7 +47,12 @@ export const siteConfig = {
     {
       name: "Databases",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>`,
-      skills: ["PostgreSQL", "MongoDB", "Neo4j", "ChromaDB", "Trino"],
+      skills: ["PostgreSQL", "MongoDB", "Neo4j", "ChromaDB", "OpenSearch","MinIO"],
+    },
+    {
+      name: "Big Data & Analytics",
+      icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><line x1="22" y1="10" x2="16" y2="10"/><line x1="22" y1="14" x2="16" y2="14"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="10" y1="6" x2="10.01" y2="6"/><line x1="14" y1="6" x2="14.01" y2="6"/></svg>`,
+      skills: ["Apache Spark", "Apache Hadoop", "Nifi", "ClickHouse", "Trino", "dbt", "Airflow", "Flink", "Kafka", "Prometheus", "Grafana"],
     },
   ],
   
@@ -74,7 +79,21 @@ export const siteConfig = {
       skills: ["Django", "Neo4j", "Neomodel","Cypher"],
     },
     {
-      name: "Segmentation of the customers of an e-commerce platform",
+      name: "Artify: Neural Style Transfer Implementation",
+      description:
+        "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016) · VGG19 feature extraction, Gram matrix style loss, L-BFGS optimisation, Streamlit web app.",
+      link: "https://github.com/tchernodawda/artify.git",
+      skills: ["PyTorch", "Neural Networks", "VGG19","Gram Matrix", "L-BFGS", "Streamlit"],
+    },
+    {
+      name: "Tontuma: Visual Question Answering App",
+      description:
+        "Streamlit Visual Question Answering (VQA) app powered by ViLT (dandelin/vilt-b32-finetuned-vqa): upload an image, ask a question, get an instant answer.",
+      link: "https://github.com/tchernodawda/tontuma.git",
+      skills: ["Python", "ViLT", "Streamlit", "VQA"],
+    },
+    {
+      name: "Olist Segmentation: Customer Segmentation for an E-commerce Platform",
       description:
         "Complete machine learning pipeline for customer segmentation using enriched RFM features and KMeans clustering on 93K clients, with MLflow tracking and FastAPI deployment",
       link: "https://github.com/tchernodawda/olist-customer-segmentation.git",
