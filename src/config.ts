@@ -149,7 +149,7 @@ export const siteConfig = {
       ],
     },
     {
-      school: "Lycée Scientifique d’Excellence de Diourbel (LSED)",
+      school: "Lycée Scientifique d’Excellence (LSED)",
       degree: "Scientific Baccalaureate",
       dateRange: "Jan 2019 - Jul 2021",
       achievements: [
