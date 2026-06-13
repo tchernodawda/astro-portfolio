@@ -145,39 +145,38 @@ export const siteConfig = {
         title: "L'Étranger",
         author: "Albert Camus",
         cover: "/books/letranger.webp",
-        note: "Un classique qui explore l'absurdité de la condition humaine et la quête de sens dans un monde indifférent.",
+        note: "A classic novel that explores the absurdity of the human condition and the search for meaning in an indifferent world.",
       },
       {
         title: "Des souris et des hommes",
         author: "John Steinbeck",
         cover: "/books/sourisethommes.jpg",
-        note: "Une histoire poignante d'amitié et de rêves brisés pendant la Grande Dépression.",
+        note: "A moving story of friendship and shattered dreams during the Great Depression.",
       },
       {
         title: "La vague",
         author: "Todd Strasser",
         cover: "/books/lavague.jpg",
-        note: "Un récit captivant qui démontre comment les régimes totalitaires peuvent émerger et manipuler les masses.",
+        note: "A compelling story that demonstrates how totalitarian regimes can emerge and manipulate the masses.",
       },
       {
         title: "La vie devant soi",
         author: "Romain Gary",
         cover: "/books/laviedevantsoi.jfif",
-        note: "Une belle et émouvante histoire d'amour entre Momo et Madame Rosa.",
+        note: "A beautiful and touching story of love between Momo and Madame Rosa, exploring themes of identity and belonging.",
       },
       {
         title: "Les bouts de bois de Dieu",
         author: "Sembène Ousmane",
         cover: "/books/lesboutsdeboisdedieu.jpg",
-        note: "Un roman puissant qui met en lumière les thèmes de la solidarité, de la résistance et de l'injustice sociale.",
+        note: "A powerful novel that highlights themes of solidarity, resistance, and social injustice.",
       },
       {
         title: "Soufi mon amour",
         author: "Elif Shafak",
         cover: "/books/soufi.jpg",
-        note: "Un roman émouvant qui explore les thèmes de l'amour, de la tolérance et de la résilience face à l'adversité.",
+        note: "A profound novel that explores the transformative power of love, spirituality, and the teachings of Rumi through two intertwined stories across centuries.",
       },
-
     ],
     photos: [
       {

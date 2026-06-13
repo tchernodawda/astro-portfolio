@@ -5,7 +5,7 @@ const other = siteConfig.otherThings;
 if (!other) return;
 ---
 
-<section id="other" class="p-8 sm:p-12 md:p-16 lg:p-24">
+<section id="otherthings" class="p-8 sm:p-12 md:p-16 lg:p-24">
   <div>
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
 
@@ -33,9 +33,9 @@ if (!other) return;
             <h3 class="text-lg font-semibold text-gray-900 mb-6 other-subtitle"> Some of my favorite books </h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.books.map((book) => (
-                <div class="book-card flex items-center gap-4 p-4 rounded-2xl border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
+                <div class="book-card flex items-center gap-4 p-3 rounded-2xl border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
                   {book.cover && (
-                    <div class="w-16 flex-shrink-0  overflow-hidden shadow-sm">
+                    <div class="w-16 flex-shrink-0 overflow-hidden shadow-sm">
                       <img
                         src={book.cover}
                         alt={book.title}
@@ -47,9 +47,9 @@ if (!other) return;
                     <p class="font-semibold text-gray-900 text-sm leading-snug other-book-title">
                       {book.title}
                     </p>
-                    <p class="text-sm text-gray-500 mt-1 other-text-muted">by {book.author}</p>
+                    <p class="text-sm text-gray-600 mt-1 other-text-muted">{book.author}</p>
                     {book.note && (
-                      <p class="text-xs text-gray-400 mt-1 other-text-muted">{book.note}</p>
+                      <p class="text-xs text-gray-600 mt-1 other-text-muted">{book.note}</p>
                     )}
                   </div>
                 </div>
