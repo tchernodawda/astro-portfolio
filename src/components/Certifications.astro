@@ -3,7 +3,7 @@ import { siteConfig } from "../config";
 
 const issuerLogos: Record<string, string> = {
   Oracle: "https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg",
-  Huawei: "https://upload.wikimedia.org/wikipedia/en/thumb/0/04/Huawei_Standard_logo.svg/3840px-Huawei_Standard_logo.svg.png",
+  Huawei: "https://www.logo.wine/a/logo/Huawei/Huawei-Logo.wine.svg",
   Cisco: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cisco_logo_blue_2016.svg/250px-Cisco_logo_blue_2016.svg.png",
 };
 ---
@@ -16,7 +16,7 @@ const issuerLogos: Record<string, string> = {
 
           <div class="lg:col-span-4">
             <h2 class="text-3xl sm:text-4xl font-semibold md:text-5xl text-gray-900 cert-section-title">
-              Certifications
+              some certifications
             </h2>
             <div class="w-[75px] h-[5px] mt-2 rounded-full" style={`background-color: ${siteConfig.accentColor}`} />
             <p class="mt-4 text-sm text-gray-500 leading-relaxed cert-intro">
@@ -35,14 +35,14 @@ const issuerLogos: Record<string, string> = {
                     class={`cert-card flex items-center gap-5 relative p-4 sm:p-5 bg-gray-50 rounded-xl border border-gray-200 transition-all duration-300 ${cert.link && cert.link !== "#" ? "hover:bg-white hover:shadow-xl hover:border-gray-300 hover:-translate-y-0.5 cursor-pointer" : "cursor-default"}`}
                   >
                     <!-- Logo émetteur -->
-                    <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
                         <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
-                        {issuerLogos[cert.issuer]
-                            ? <img src={issuerLogos[cert.issuer]} alt={cert.issuer} class="max-h-6 w-auto object-cover" />
-                            : <span class="text-xs font-bold text-gray-500">{cert.issuer}</span>
-                        }
-                        </div>                    
-                    </div>
+                            <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
+                            {issuerLogos[cert.issuer]
+                                ? <img src={issuerLogos[cert.issuer]} alt={cert.issuer} class="max-h-6 w-auto object-cover" />
+                                : <span class="text-xs font-bold text-gray-500">{cert.issuer}</span>
+                            }
+                            </div>                    
+                        </div>
 
                     <!-- Séparateur vertical -->
                     <div class="cert-divider w-px h-12 bg-gray-200 flex-shrink-0" />
