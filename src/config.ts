@@ -175,7 +175,7 @@ export const siteConfig = {
         title: "Soufi mon amour",
         author: "Elif Shafak",
         cover: "/books/soufi.jpg",
-        note: "A profound novel that explores the transformative power of love, spirituality, and the teachings of Rumi through two intertwined stories across centuries.",
+        note: "A profound novel that explores the transformative power of love, spirituality, and the teachings of Rumi.",
       },
     ],
     photos: [
