@@ -187,17 +187,25 @@ export const siteConfig = {
         title: "Vents d'est, vents d'ouest",
         author: "Pearl S. Buck",
         cover: "/books/ventsestventsouest.jpg",
-        note: "A poignant exploration of cultural identity, family dynamics, and the clash between tradition and modernity in a rapidly changing world.",
+        note: "A poignant exploration of cultural identity, family dynamics, and the clash between tradition and modernity.",
       },
     ],
     photos: [
       {
         src: "https://i.pinimg.com/736x/53/8d/93/538d9300516390ca63f4807ad11c1870.jpg",
-        caption: "Corniche ouest de Dakar, Sénégal",
+        caption: "western corniche of Dakar",
       },
       {
         src: "https://i.pinimg.com/736x/5d/4a/4d/5d4a4d7d55b7fe3094a2271867341202.jpg",
-        caption: "Ecole normale de Dakar, Sénégal",
+        caption: "surroundings of normal school of dakar",
+      },
+      {
+        src: "https://i.pinimg.com/736x/8d/b3/cf/8db3cf0e63fee3d5169070bd873b96ff.jpg",
+        caption: "southern island of Ndar",
+      },
+      {
+        src: "https://i.pinimg.com/736x/d4/06/82/d40682953c7fb271db4feba97fd2ee9e.jpg",
+        caption: "island of Ndar, Sénégal",
       },
     ],
   },
