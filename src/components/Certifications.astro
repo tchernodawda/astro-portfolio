@@ -3,8 +3,8 @@ import { siteConfig } from "../config";
 
 const issuerLogos: Record<string, string> = {
   Oracle: "https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg",
-  Huawei: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Huawei_Standard_logo.svg",
-  Cisco: "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg",
+  Huawei: "https://download.logo.wine/logo/Huawei/Huawei-Logo.wine.png",
+  Cisco: "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Cisco_logo_blue_2016.svg/250px-Cisco_logo_blue_2016.svg.png",
 };
 ---
 
@@ -74,7 +74,7 @@ const issuerLogos: Record<string, string> = {
 
                     <!-- Flèche si lien -->
                     {cert.link && cert.link !== "#" && (
-                      <div class="cert-arrow absolute top-4 right-4 w-8 h-8 flex items-center justify-center bg-gray-900 rounded-full text-white transition-all duration-300 group-hover:bg-gray-700">
+                      <div class="cert-arrow flex-shrink-0 self-start w-8 h-8 flex items-center justify-center bg-gray-900 rounded-full text-white transition-all duration-300 group-hover:bg-gray-700">
                         <svg class="w-3.5 h-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 17L17 7M17 7H7M17 7V17" />
                         </svg>
