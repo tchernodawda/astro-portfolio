@@ -103,7 +103,7 @@ export const siteConfig = {
 
   experience: [
     {
-      company: "Orange Senegal",
+      company: "Sonatel ~ Orange",
       title: "Data & AI Engineering Intern",
       dateRange: "01/2026 - Present",
       bullets: [
@@ -114,7 +114,7 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Orange Senegal",
+      company: "Sonatel ~ Orange",
       title: "AI Engineering Intern",
       dateRange: "07/2025 - 12/2025",
       bullets: [
@@ -124,7 +124,7 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Orange Senegal",
+      company: "Sonatel ~ Orange",
       title: "Data Engineering Intern",
       dateRange: "07/2024 - 11/2024",
       bullets: [
@@ -149,7 +149,7 @@ export const siteConfig = {
       ],
     },
     {
-      school: "Lycée Scientifique d’Excellence de Diourbel(LSED)",
+      school: "Lycée Scientifique d’Excellence de Diourbel (LSED)",
       degree: "Scientific Baccalaureate",
       dateRange: "Jan 2019 - Jul 2021",
       achievements: [
