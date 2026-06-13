@@ -168,7 +168,7 @@ export const siteConfig = {
       {
         title: "Les bouts de bois de Dieu",
         author: "Sembène Ousmane",
-        cover: "/books/lesboutsdeboisdeDieu.jpg",
+        cover: "/books/lesboutsdeboisdedieu.jpg",
         note: "Un roman puissant qui met en lumière les thèmes de la solidarité, de la résistance et de l'injustice sociale.",
       },
       {
