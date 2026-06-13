@@ -17,6 +17,13 @@ import { siteConfig } from "../config";
               class="w-[75px] h-[5px] mt-2 rounded-full"
               style={`background-color: ${siteConfig.accentColor}`}
             />
+            <div
+              class="w-[75px] h-[5px] mt-2 rounded-full"
+              style={`background-color: ${siteConfig.accentColor}`}
+            />
+            {siteConfig.skillsIntro && (
+              <p class="mt-4 text-sm text-gray-500 leading-relaxed">{siteConfig.skillsIntro}</p>
+      )}
           </div>
 
           <!-- Cards à droite, 2 par ligne -->

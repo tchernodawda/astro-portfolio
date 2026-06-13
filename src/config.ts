@@ -16,7 +16,9 @@ export const siteConfig = {
 
   skills: ["Programming", "Machine Learning", "Deep Learning", "Data Engineering", "Cloud Computing", "Mathematics"],
 
-    skillCategories: [
+  skillsIntro: "My expertise is built through hands-on projects, professional internships, certifications, and continuous learning. Every technology presented here has been used in real-world environments, enabling me to design solutions, tackle complex challenges, and strengthen my practical knowledge across software engineering, artificial intelligence, data science, cloud computing, and DevOps practices.",
+
+  skillCategories: [
     {
       name: "Soft Skills",
       icon: `<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>`,
@@ -80,7 +82,7 @@ export const siteConfig = {
     },
   ],
 
-   experience: [
+  experience: [
     {
       company: "Orange Senegal",
       title: "Data & AI Engineering Intern",
@@ -121,18 +123,21 @@ export const siteConfig = {
       degree: "Engineering Degree in Computer Science",
       dateRange: "Jan 2022 - Jul 2026",
       achievements: [
-        "Strong emphasis on practical projects and internships",
+        "Strong emphasis on practical projects and internships in real-world settings",
         "High-level coursework in algorithms, data science, machine learning, and distributed systems",
-        "Activities: academic quiz competitions, fablab manager, student journalism",
+        "Foundation in mathematics, statistics, and computer science principles",
+        "Activities: academic quiz competitions, fablab manager, student journalism, and athletics",
       ],
     },
     {
-      school: "Lycée Scientifique d’Excellence (LSED)",
+      school: "Lycée Scientifique d’Excellence de Diourbel(LSED)",
       degree: "Scientific Baccalaureate",
       dateRange: "Jan 2019 - Jul 2021",
       achievements: [
-        "Strong foundation in mathematics and physics",
         "Selective excellence program",
+        "High-level coursework in advanced mathematics, physics, and computer science",
+        "Graduated with honors and distinction",
+        "Awarded a national distinction in History at the Concours Général Sénégalais, recognizing academic excellence among top students nationwide",
         "Activities: academic quiz competitions, athletics",
       ],
     },
