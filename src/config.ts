@@ -137,4 +137,57 @@ export const siteConfig = {
       ],
     },
   ],
+
+  otherThings: {
+    intro: "Beyond coding, I enjoy reading books, exploring new ideas, and capturing meaningful moments through photography. Whether it's getting lost in a thought-provoking book or preserving memories through my camera lens, these activities inspire my creativity, broaden my perspective, and help me see the world in new ways. Here are a few things that are close to my heart.",
+    books: [
+      {
+        title: "L'Étranger",
+        author: "Albert Camus",
+        cover: "/books/etranger.jpg",
+        note: "Un classique de la littérature française qui explore l'absurdité de la condition humaine à travers les yeux d'un homme indifférent au monde qui l'entoure.",
+      },
+      {
+        title: "Des souris et des hommes",
+        author: "John Steinbeck",
+        cover: "/books/dessourisetdeshommes.jpg",
+        note: "Une histoire poignante d'amitié et de rêves brisés pendant la Grande Dépression, mettant en lumière les luttes des travailleurs migrants et la nature humaine.",
+      },
+      {
+        title: "La vague",
+        author: "Todd Strasser",
+        cover: "/books/lavague.jpg",
+        note: "Un récit captivant basé sur une expérience réelle, où un enseignant crée un mouvement autoritaire dans sa classe pour démontrer comment les régimes totalitaires peuvent émerger et manipuler les masses.",
+      },
+      {
+        title: "La vie devant soi",
+        author: "Romain Gary",
+        cover: "/books/laviedevantsoi.jfif",
+        note: "Une histoire émouvante d'un jeune garçon arabe élevé par une vieille femme juive dans un quartier populaire de Paris, explorant les thèmes de l'amour, de la tolérance et de la résilience face à l'adversité.",
+      },
+      {
+        title: "Les bouts de bois de Dieu",
+        author: "Sembène Ousmane",
+        cover: "/books/lesboutsdebisdeDieu.jpg",
+        note: "Un roman puissant qui raconte la lutte des cheminots sénégalais pour leurs droits pendant la colonisation, mettant en lumière les thèmes de la solidarité, de la résistance et de l'injustice sociale.",
+      },
+      {
+        title: "Soufi mon amour",
+        author: "Elif Shafak",
+        cover: "/books/soufi.jpg",
+        note: ".",
+      },
+
+    ],
+    photos: [
+      {
+        src: "/photos/photo1.jpg", 
+        caption: "Dakar, Sénégal",
+      },
+      {
+        src: "/photos/photo2.jpg",
+        caption: "Un moment capturé",
+      },
+    ],
+  },
 };

@@ -1,0 +1,101 @@
+---
+import { siteConfig } from "../config";
+
+const other = siteConfig.otherThings;
+if (!other) return;
+---
+
+<section id="other" class="p-8 sm:p-12 md:p-16 lg:p-24">
+  <div>
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-start">
+
+      <!-- Titre -->
+      <div class="lg:col-span-4">
+        <h2 class="text-3xl sm:text-4xl font-semibold md:text-5xl text-gray-900 other-title">
+          Other things
+        </h2>
+        <div class="w-[75px] h-[5px] mt-2 rounded-full" style={`background-color: ${siteConfig.accentColor}`} />
+      </div>
+
+      <!-- Contenu -->
+      <div class="lg:col-span-8 space-y-14">
+
+        <!-- Intro -->
+        {other.intro && (
+          <p class="text-base sm:text-lg leading-relaxed text-gray-600 other-text">
+            {other.intro}
+          </p>
+        )}
+
+        <!-- Livres -->
+        {other.books && other.books.length > 0 && (
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-6 other-subtitle">📚 Books</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {other.books.map((book) => (
+                <div class="book-card flex items-center gap-4 p-4 rounded-2xl border border-gray-200 bg-white transition-all duration-200 hover:shadow-md">
+                  {book.cover && (
+                    <div class="w-16 flex-shrink-0 rounded-lg overflow-hidden shadow-sm">
+                      <img
+                        src={book.cover}
+                        alt={book.title}
+                        class="w-full h-auto object-cover"
+                      />
+                    </div>
+                  )}
+                  <div class="min-w-0">
+                    <p class="font-semibold text-gray-900 text-sm leading-snug other-book-title">
+                      {book.title}
+                    </p>
+                    <p class="text-sm text-gray-500 mt-1 other-text-muted">by {book.author}</p>
+                    {book.note && (
+                      <p class="text-xs text-gray-400 mt-1 other-text-muted">{book.note}</p>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <!-- Photos -->
+        {other.photos && other.photos.length > 0 && (
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-6 other-subtitle">📷 Photos</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {other.photos.map((photo) => (
+                <div class="photo-card rounded-2xl overflow-hidden border border-gray-200 group">
+                  <div class="aspect-video overflow-hidden bg-gray-100">
+                    <img
+                      src={photo.src}
+                      alt={photo.caption}
+                      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  {photo.caption && (
+                    <p class="px-4 py-3 text-sm text-gray-500 other-text-muted">{photo.caption}</p>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  :global(html.dark) .other-title,
+  :global(html.dark) .other-subtitle,
+  :global(html.dark) .other-book-title { color: #f1f5f9; }
+  :global(html.dark) .other-text { color: #94a3b8; }
+  :global(html.dark) .other-text-muted { color: #64748b; }
+  :global(html.dark) .book-card {
+    background-color: #1e293b;
+    border-color: #334155;
+  }
+  :global(html.dark) .photo-card { border-color: #334155; }
+  :global(html.dark) .photo-card .bg-gray-100 { background-color: #1e293b; }
+</style>
