@@ -38,7 +38,7 @@ const issuerLogos: Record<string, string> = {
                     <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
                         <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
                         {issuerLogos[cert.issuer]
-                            ? <img src={issuerLogos[cert.issuer]} alt={cert.issuer} class="max-h-6 w-auto object-contain" />
+                            ? <img src={issuerLogos[cert.issuer]} alt={cert.issuer} class="max-h-6 w-auto object-cover" />
                             : <span class="text-xs font-bold text-gray-500">{cert.issuer}</span>
                         }
                         </div>                    
@@ -51,9 +51,6 @@ const issuerLogos: Record<string, string> = {
                     <div class="flex-1 min-w-0 space-y-2">
                       <div class="flex items-start justify-between gap-4">
                         <div>
-                          <span class="text-xs font-mono" style={{ color: siteConfig.accentColor }}>
-                            0{index + 1}
-                          </span>
                           <h3 class="cert-title text-sm sm:text-base font-semibold text-gray-900 mt-0.5 leading-snug">
                             {cert.name}
                           </h3>
