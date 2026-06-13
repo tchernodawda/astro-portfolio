@@ -2,9 +2,9 @@
 import { siteConfig } from "../config";
 
 const issuerLogos: Record<string, string> = {
-  Oracle: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Oracle_logo.svg/3840px-Oracle_logo.svg.png",
-  Huawei: "https://en.wikipedia.org/wiki/File:Huawei_Standard_logo.svg",
-  Cisco: "https://commons.wikimedia.org/wiki/File:Cisco_logo_blue_2016.svg"
+  Oracle: "https://upload.wikimedia.org/wikipedia/commons/5/50/Oracle_logo.svg",
+  Huawei: "https://upload.wikimedia.org/wikipedia/commons/e/e8/Huawei_Standard_logo.svg",
+  Cisco: "https://upload.wikimedia.org/wikipedia/commons/0/08/Cisco_logo_blue_2016.svg",
 };
 ---
 
@@ -36,7 +36,12 @@ const issuerLogos: Record<string, string> = {
                   >
                     <!-- Logo émetteur -->
                     <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
-                      <Fragment set:html={issuerLogos[cert.issuer] ?? `<span class="text-xs font-bold text-gray-500">${cert.issuer}</span>`} />
+                        <div class="cert-logo w-20 flex-shrink-0 flex items-center justify-center">
+                        {issuerLogos[cert.issuer]
+                            ? <img src={issuerLogos[cert.issuer]} alt={cert.issuer} class="max-h-6 w-auto object-contain" />
+                            : <span class="text-xs font-bold text-gray-500">{cert.issuer}</span>
+                        }
+                        </div>                    
                     </div>
 
                     <!-- Séparateur vertical -->
