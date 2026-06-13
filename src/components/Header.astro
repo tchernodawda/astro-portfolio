@@ -5,6 +5,7 @@ const hasSkills = siteConfig.skillCategories && siteConfig.skillCategories.lengt
 const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
 const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
 const hasEducation = siteConfig.education && siteConfig.education.length > 0;
+const hasOtherThings = siteConfig.otherThings && ((siteConfig.otherThings.books && siteConfig.otherThings.books.length > 0) || (siteConfig.otherThings.photos && siteConfig.otherThings.photos.length > 0));
 ---
 
 <header
@@ -18,7 +19,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
           href="#about"
           class="text-gray-700 hover:text-black transition-colors font-medium"
         >
-          About
+          about
         </a>
       </li>
       {
@@ -28,7 +29,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               href="#skills"
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
-              Skills
+              skills
             </a>
           </li>
         )
@@ -40,7 +41,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               href="#projects"
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
-              Projects
+              projects
             </a>
           </li>
         )
@@ -52,7 +53,7 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               href="#experience"
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
-              Experience
+              experience
             </a>
           </li>
         )
@@ -64,7 +65,19 @@ const hasEducation = siteConfig.education && siteConfig.education.length > 0;
               href="#education"
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
-              Education
+              education
+            </a>
+          </li>
+        )
+      }
+      {
+        hasOtherThings && (
+          <li>
+            <a
+              href="#otherthings"
+              class="text-gray-700 hover:text-black transition-colors font-medium"
+            >
+              other things
             </a>
           </li>
         )
