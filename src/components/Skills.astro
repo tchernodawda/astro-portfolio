@@ -11,14 +11,14 @@ import { siteConfig } from "../config";
           <!-- Titre à gauche -->
           <div class="lg:col-span-4">
             <h2 class="text-3xl sm:text-4xl font-semibold md:text-5xl text-gray-900">
-              skills
+              Skills & Technologies
             </h2>
             <div
               class="w-[75px] h-[5px] mt-2 rounded-full"
               style={`background-color: ${siteConfig.accentColor}`}
             />
             {siteConfig.skillsIntro && (
-              <p class="mt-5 text-sm text-gray-600 leading-relaxed">{siteConfig.skillsIntro}</p>
+              <p class="mt-5 text-sm text-gray-700 leading-relaxed">{siteConfig.skillsIntro}</p>
             )}
           </div>
 
@@ -29,11 +29,12 @@ import { siteConfig } from "../config";
                 <div class="skill-card flex flex-col p-6 bg-gray-50 rounded-2xl border border-gray-200 hover:shadow-xl hover:border-gray-300 hover:-translate-y-1 transition-all duration-300">
 
                   <div class="flex items-center gap-3 mb-5">
+                    
                     <div
                       class="w-9 h-9 rounded-full flex items-center justify-center flex-shrink-0"
                       style={`background-color: ${siteConfig.accentColor}`}
                     >
-                      <Fragment set:html={category.icon} />
+                    <Fragment set:html={category.icon} /> 
                     </div>
                     <h3 class="skill-title font-semibold text-gray-900 text-lg leading-tight">
                       {category.name}

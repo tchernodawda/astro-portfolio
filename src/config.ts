@@ -143,6 +143,36 @@ export const siteConfig = {
     },
   ],
 
+  certifications: [
+    {
+      name: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
+      issuer: "Oracle",
+      date: "Jul 2025",
+      badgeColor: "#F80000",
+      badgeInitials: "OCI",
+      link: "https://catalog-education.oracle.com/...",
+      skills: ["AI Foundations", "Oracle Cloud", "Machine Learning", "Data Science"],
+    },
+    {
+      name: "Information Representation and Data Organization",
+      issuer: "Huawei",
+      date: "Feb 2025",
+      badgeColor: "#CF0A2C",
+      badgeInitials: "HW",
+      link: "#",
+      skills: ["Data Modeling", "Data Compression", "Data Structures", "Huawei ICT Academy"],
+    },
+    {
+      name: "Search and AI",
+      issuer: "Huawei",
+      date: "Feb 2025",
+      badgeColor: "#CF0A2C",
+      badgeInitials: "HW",
+      link: "#",
+      skills: ["Search Algorithms", "Information Retrieval", "AI Search", "Huawei ICT Academy"],
+    },
+],
+
   otherThings: {
     intro: "Beyond coding, I enjoy reading books, exploring new ideas, and capturing meaningful moments through photography. Whether it's getting lost in a thought-provoking book or preserving memories through my camera lens, these activities inspire my creativity, broaden my perspective, and help me see the world in new ways. Here are a few things that are close to my heart.",
     books: [

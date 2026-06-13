@@ -5,6 +5,7 @@ const hasSkills = siteConfig.skillCategories && siteConfig.skillCategories.lengt
 const hasProjects = siteConfig.projects && siteConfig.projects.length > 0;
 const hasExperience = siteConfig.experience && siteConfig.experience.length > 0;
 const hasEducation = siteConfig.education && siteConfig.education.length > 0;
+const hasCertifications = siteConfig.certifications && siteConfig.certifications.length > 0;
 const hasOtherThings = siteConfig.otherThings && ((siteConfig.otherThings.books && siteConfig.otherThings.books.length > 0) || (siteConfig.otherThings.photos && siteConfig.otherThings.photos.length > 0));
 ---
 
@@ -66,6 +67,18 @@ const hasOtherThings = siteConfig.otherThings && ((siteConfig.otherThings.books 
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               education
+            </a>
+          </li>
+        )
+      }
+      {
+        hasCertifications && (
+          <li>
+            <a
+              href="#certifications"
+              class="text-gray-700 hover:text-black transition-colors font-medium"
+            >
+              certifications
             </a>
           </li>
         )
