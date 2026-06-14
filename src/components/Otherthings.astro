@@ -93,6 +93,39 @@ if (!other) return;
           </div>
         )}
 
+        <!-- Chaînes YouTube -->
+        {other.youtubeChannels && other.youtubeChannels.length > 0 && (
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-6 other-subtitle">▶️ YouTube</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {other.youtubeChannels.map((channel) => (
+                <a
+                  href={channel.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="book-card flex items-center gap-4 p-4 rounded-2xl border border-gray-200 bg-white transition-all duration-200 hover:shadow-md hover:-translate-y-0.5"
+                >
+                  <div class="w-12 h-12 flex-shrink-0 rounded-full overflow-hidden shadow-sm">
+                    <img
+                      src={channel.logo}
+                      alt={channel.name}
+                      class="w-full h-full object-cover"
+                    />
+                  </div>
+                  <div class="min-w-0">
+                    <p class="font-semibold text-gray-900 text-sm other-book-title">
+                      {channel.name}
+                    </p>
+                    <p class="text-xs text-gray-400 mt-1 leading-relaxed other-text-muted">
+                      {channel.description}
+                    </p>
+                  </div>
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
         <!-- Photos -->
         {other.photos && other.photos.length > 0 && (
           <div>

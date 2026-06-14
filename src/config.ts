@@ -310,6 +310,21 @@ export const siteConfig = {
       },
     ],
 
+    youtubeChannels: [
+      {
+        name: "Kurzgesagt",
+        logo: "https://yt3.googleusercontent.com/ytc/AIdro_n_BcAAAAAA",
+        description: "Complex scientific and philosophical topics explained through stunning animation.",
+        url: "https://www.youtube.com/@kurzgesagt",
+      },
+      {
+        name: "Veritasium",
+        logo: "https://yt3.googleusercontent.com/ytc/AIdro_m_BcAAAAAA",
+        description: "Fascinating science experiments and counterintuitive ideas about the world.",
+        url: "https://www.youtube.com/@veritasium",
+      },
+    ],
+
     photos: [
       {
         src: "https://i.pinimg.com/736x/53/8d/93/538d9300516390ca63f4807ad11c1870.jpg",
