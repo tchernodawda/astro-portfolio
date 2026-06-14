@@ -327,6 +327,15 @@ export const siteConfig = {
         src: "https://i.pinimg.com/736x/d4/06/82/d40682953c7fb271db4feba97fd2ee9e.jpg",
         caption: "island of Ndar",
       },
+      {
+        src: "https://i.pinimg.com/736x/04/cf/4c/04cf4c36918660eb795e44113d05dba9.jpg",
+        caption: "Bene tally, grand Dakar",
+      },
+      {
+        src: "https://i.pinimg.com/736x/2d/fa/77/2dfa771bb04a1a8f2b947c7a4ce46f56.jpg",
+        caption: "ucad, western corniche",
+      },
+      
     ],
   },
 };
