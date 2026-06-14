@@ -256,7 +256,7 @@ export const siteConfig = {
       {
         title: "Parasite",
         director: "Bong Joon Ho",
-        poster: "https://m.media-amazon.com/images/I/81hsswTfQXL._AC_UF894,1000_QL80_.jpg",
+        poster: "https://image.tmdb.org/t/p/original/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
         note: "A sharp critique of social inequality.",
       },
       {
