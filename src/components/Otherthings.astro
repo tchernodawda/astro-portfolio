@@ -33,7 +33,7 @@ if (!other) return;
             <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> some of my favorite books </h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.books.map((book) => (
-                <div class="book-card flex items-center gap-4 p-3 rounded border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
+                <div class="book-card flex items-center gap-4 p-2 rounded border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
                   {book.cover && (
                     <div class="w-16 flex-shrink-0 overflow-hidden shadow-sm">
                       <img
@@ -64,7 +64,7 @@ if (!other) return;
             <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle">films and series that i recommend</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.movies.map((movie) => (
-                <div class="book-card flex items-center gap-5 p-4 border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
+                <div class="book-card flex items-center gap-5 p-2 border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
                   {movie.poster && (
                     <div class="w-20 flex-shrink-0 overflow-hidden shadow-sm">
                       <img
