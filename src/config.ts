@@ -60,35 +60,35 @@ export const siteConfig = {
      {
       name: "Ilam: End-to-end Data Lakehouse platform with agentic intelligence",
       description:
-        "Fully open-source, end-to-end Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
+        "Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
       link: "https://github.com/tchernodawda/ilam.git",
-      skills: ["MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph"],
+      skills: ["Docker","MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph"],
     },
     {
-      name: "Seet: Multimodal Financial Document Intelligence System",
+      name: "Séet: Multimodal Financial Document Intelligence System",
       description:
-        "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis",
+        "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis and question answering",
       link: "https://github.com/tchernodawda/seet.git",
-      skills: ["Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
+      skills: ["Docker", "Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
       name: "Graphlens: Data Lineage & Metadata Management Web Application",
       description:
         "Web application for managing and visualizing data table metadata and lineage relationships, backed by a Neo4j graph database",
       link: "https://github.com/tchernodawda/graphlens.git",
-      skills: ["Django", "Neo4j", "Neomodel","Cypher"],
+      skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
     },
     {
       name: "Artify: Neural Style Transfer Implementation",
       description:
-        "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016) · VGG19 feature extraction, Gram matrix style loss, L-BFGS optimisation, Streamlit web app.",
+        "PyTorch implementation of NST (Gatys et al. 2016) · VGG19 feature extraction, Gram matrix style loss, L-BFGS optimisation",
       link: "https://github.com/tchernodawda/artify.git",
-      skills: ["PyTorch", "Neural Networks", "VGG19","Gram Matrix", "L-BFGS", "Streamlit"],
+      skills: ["Docker", "PyTorch", "Neural Networks", "VGG19","Gram Matrix", "L-BFGS", "Streamlit"],
     },
     {
       name: "Tontuma: Visual Question Answering App",
       description:
-        "Streamlit Visual Question Answering (VQA) app powered by ViLT (dandelin/vilt-b32-finetuned-vqa): upload an image, ask a question, get an instant answer.",
+        "Streamlit Visual Question Answering (VQA) app powered by ViLT: upload an image, ask a question, get an instant answer",
       link: "https://github.com/tchernodawda/tontuma.git",
       skills: ["Python", "ViLT", "Streamlit", "VQA"],
     },
@@ -97,7 +97,7 @@ export const siteConfig = {
       description:
         "Complete machine learning pipeline for customer segmentation using enriched RFM features and KMeans clustering on 93K clients, with MLflow tracking and FastAPI deployment",
       link: "https://github.com/tchernodawda/olist-customer-segmentation.git",
-      skills: ["Python", "KMeans", "RFM features","MLflow", "fastAPI"],
+      skills: ["Python", "CI/CD", "Docker", "KMeans", "RFM features","MLflow", "fastAPI"],
     },
   ],
 
@@ -154,9 +154,9 @@ export const siteConfig = {
       dateRange: "Jan 2019 - Jul 2021",
       achievements: [
         "Selective excellence program",
-        "High-level coursework in advanced mathematics, physics, and computer science",
+        "High-level coursework in advanced mathematics and physics",
         "Graduated with honors and distinction",
-        "Awarded a national distinction in History at the Concours Général Sénégalais, recognizing academic excellence among top students nationwide",
+        "Awarded a national distinction in History at the Concours Général Sénégalais",
         "Activities: academic quiz competitions, athletics",
       ],
     },
@@ -194,7 +194,8 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Beyond coding, I enjoy reading books, exploring new ideas, and capturing meaningful moments through photography. Whether it's getting lost in a thought-provoking book or preserving memories through my camera lens, these activities inspire my creativity, broaden my perspective, and help me see the world in new ways. Here are a few things that are close to my heart.",
+    intro: "Beyond coding, I enjoy reading books, exploring cinema, and photography. These passions fuel my creativity, shape my perspective, and inspire the way I learn, create, and connect with the world.",
+
     books: [
       {
         title: "L'Étranger",
