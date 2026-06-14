@@ -312,16 +312,40 @@ export const siteConfig = {
 
     youtubeChannels: [
       {
-        name: "Kurzgesagt",
-        logo: "https://yt3.googleusercontent.com/ytc/AIdro_n_BcAAAAAA",
-        description: "Complex scientific and philosophical topics explained through stunning animation.",
-        url: "https://www.youtube.com/@kurzgesagt",
+        name: "3Blue1Brown",
+        logo: "https://yt3.googleusercontent.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "Ai and Mathematics explained with stunning visuals and intuitive storytelling.",
+        url: "https://www.youtube.com/@3blue1brown",
       },
       {
         name: "Veritasium",
-        logo: "https://yt3.googleusercontent.com/ytc/AIdro_m_BcAAAAAA",
+        logo: "https://yt3.googleusercontent.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj-mo",
         description: "Fascinating science experiments and counterintuitive ideas about the world.",
         url: "https://www.youtube.com/@veritasium",
+      },
+      {
+        name: "Arte",
+        logo: "https://yt3.googleusercontent.com/JvG9t1fNgirmoEWieadI9gz5wm0889z8ULzCF959u1FrDykh8LJUO9BjEGUg1k_xDOZWFNb3uQ=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "High-quality documentaries on science, culture, and society.",
+        url: "https://www.youtube.com/@Arte",
+      },
+      {
+        name: "Ted-Ed",
+        logo: "https://yt3.googleusercontent.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "High-quality educational content on a wide range of topics.",
+        url: "https://www.youtube.com/@TedEd",
+      },
+      {
+        name: "Coran de mon cœur",
+        logo: "https://yt3.googleusercontent.com/7D_pNsikRRNWH10vUalpd-Awdn5v4d43PGfHH5cCE9D_-_BV6xb-7jojZwUXTGvLdjhlugAsvw=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "Beautiful reflections on the Quran and the Prophet's teachings.",
+        url: "https://www.youtube.com/@Corandemoncœur",
+      },
+      {
+        name: "Rabbit Hole",
+        logo: "https://yt3.googleusercontent.com/L3Twb25UBCaXaiI84eh_Jh2sjT_dmoYBN2XBTZ49GumTjQatJbbJJWxvuNdOzOcni8V5eeNr=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "In-depth explorations of internet culture, technology, and society.",
+        url: "https://www.youtube.com/@RabbitHole",
       },
     ],
 
