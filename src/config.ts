@@ -338,14 +338,26 @@ export const siteConfig = {
       {
         name: "Coran de mon cœur",
         logo: "https://yt3.googleusercontent.com/7D_pNsikRRNWH10vUalpd-Awdn5v4d43PGfHH5cCE9D_-_BV6xb-7jojZwUXTGvLdjhlugAsvw=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Beautiful reflections on the Quran and the Prophet's teachings.",
+        description: "Beautiful reflections on Quran and Prophet's teachings.",
         url: "https://www.youtube.com/@Corandemoncœur",
+      },
+      {
+        name: "Mosquée Mirail-Toulouse",
+        logo: "https://yt3.googleusercontent.com/9NbbAXZKMP4e2MyX7x028HP61dhJowxXVKYJ2vwvpSsJ_-9kGAspaWCTBirykzwhE6tMxcCE4w=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "A vibrant community space for spiritual reflection and learning.",
+        url: "https://www.youtube.com/@MosqueeMirailToulouse",
       },
       {
         name: "Rabbit Hole",
         logo: "https://yt3.googleusercontent.com/L3Twb25UBCaXaiI84eh_Jh2sjT_dmoYBN2XBTZ49GumTjQatJbbJJWxvuNdOzOcni8V5eeNr=s176-c-k-c0x00ffffff-no-rj-mo",
         description: "In-depth explorations of internet culture, technology, and society.",
         url: "https://www.youtube.com/@RabbitHole",
+      },
+      {
+        name: "Big Think",
+        logo: "https://yt3.googleusercontent.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "Thought-provoking discussions with leading thinkers on science, philosophy, and culture.",
+        url: "https://www.youtube.com/@BigThink",
       },
     ],
 
