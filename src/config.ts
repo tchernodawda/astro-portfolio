@@ -245,6 +245,70 @@ export const siteConfig = {
         note: "A poignant exploration of cultural identity, family dynamics, and the clash between tradition and modernity.",
       },
     ],
+
+    movies: [
+      {
+        title: "Interstellar",
+        director: "Christopher Nolan",
+        poster: "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_.jpg",
+        note: "A breathtaking journey through space and time that questions the limits of human love and science.",
+      },
+      {
+        title: "Parisite",
+        director: "Bong Joon Ho",
+        poster: "https://m.media-amazon.com/images/I/81hsswTfQXL._AC_UF894,1000_QL80_.jpg",
+        note: "A brilliant social satire that explores class struggle and the dark side of human nature with sharp wit and suspense.",
+      },
+      {
+        title: "Guelwaar",
+        director: "Ousmane Sembène",
+        poster: "https://m.media-amazon.com/images/M/MV5BNDFlMzQwNzItZjM3Ni00NmZkLTliZTQtNjVhYzBiMTIwZjllXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        note: "A powerful film that delves into themes of cultural identity, social injustice, and the clash between tradition and modernity in Senegal.",
+      },
+      {
+        title: "Forrest Gump",
+        director: "Robert Zemeckis",
+        poster: "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_.jpg",
+        note: "A heartwarming tale of an optimistic man with a low IQ who inadvertently becomes involved in some of the most significant events of the 20th century.",
+      },
+      {
+        title: "The Good Doctor",
+        director: "David Shore",
+        poster: "https://m.media-amazon.com/images/M/MV5BZjY0ZWNkNjMtYzdkOC00MmM4LThjYzUtN2UyZWMxODk0ZjhiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+        note: "A compelling medical drama that follows a young surgeon with autism and savant syndrome as he navigates the challenges of working in a prestigious hospital.",
+      },
+      {
+        title: "C'est la vie !",
+        director: "Marguerite Abouet",
+        poster: "https://www.cestlavie.tv/wp-content/uploads/2023/11/cropped-Cest-La-Vie-.png",
+        note: "A vibrant and heartfelt film that celebrates the resilience of the human spirit and the power of community in the face of adversity.",
+      },
+      {
+        title: "Borom Sarret",
+        director: "Ousmane Sembène",
+        poster: "https://m.media-amazon.com/images/M/MV5BNGEwNzk2N2EtZGM2OC00YjU0LTk0ZGUtYmZiOWI2YTRiZjlmXkEyXkFqcGc@._V1_.jpg",
+        note: "A poignant short film that offers a critical look at post-colonial African society through the eyes of a humble cart driver in Dakar.",
+      },
+      {
+        title: "Soul",
+        director: "Pete Docter, Kemp Powers",
+        poster: "https://www.awn.com/sites/default/files/styles/original/public/image/attached/1050958-soul1-1200.jpg?itok=ibB2Oopa",
+        note: "A beautifully animated film that explores the meaning of life, passion, and the human soul through the journey of a middle school music teacher.",
+      },
+      {
+        title: "Luca",
+        director: "Enrico Casarosa",
+        poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
+        note: "A heartwarming tale of a young boy who dreams of becoming a musician in the vibrant world of 1950s Italy.",
+      },
+      {
+        title: "Onward",
+        director: "Dan Scanlon",
+        poster: "https://m.media-amazon.com/images/M/MV5BODYyM2I0YTItODA2MC00NDc0LTgyZmEtODM1MWQwZmY4YzY4XkEyXkFqcGc@._V1_.jpg",
+        note: "A magical adventure that follows two elf brothers as they embark on a quest to discover if there's still magic left in their world.",
+      },
+    ],
+
     photos: [
       {
         src: "https://i.pinimg.com/736x/53/8d/93/538d9300516390ca63f4807ad11c1870.jpg",
@@ -260,7 +324,7 @@ export const siteConfig = {
       },
       {
         src: "https://i.pinimg.com/736x/d4/06/82/d40682953c7fb271db4feba97fd2ee9e.jpg",
-        caption: "island of Ndar, Sénégal",
+        caption: "island of Ndar",
       },
     ],
   },

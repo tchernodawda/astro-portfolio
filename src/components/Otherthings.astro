@@ -58,6 +58,41 @@ if (!other) return;
           </div>
         )}
 
+        <!-- Films -->
+        {other.movies && other.movies.length > 0 && (
+          <div>
+            <h3 class="text-lg font-semibold text-gray-900 mb-6 other-subtitle">🎬 Movies</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              {other.movies.map((movie) => (
+                <div class="book-card flex items-center gap-5 p-4 rounded-2xl border border-gray-200 bg-white transition-all duration-200 hover:shadow-md">
+                  {movie.poster && (
+                    <div class="w-20 flex-shrink-0 rounded-lg overflow-hidden shadow-sm">
+                      <img
+                        src={movie.poster}
+                        alt={movie.title}
+                        class="w-full h-auto object-cover"
+                      />
+                    </div>
+                  )}
+                  <div class="min-w-0">
+                    <p class="font-semibold text-gray-900 text-sm leading-snug other-book-title">
+                      {movie.title}
+                    </p>
+                    <p class="text-sm text-gray-500 mt-1 other-text-muted">
+                      by {movie.director}
+                    </p>
+                    {movie.note && (
+                      <p class="text-xs text-gray-400 mt-1 leading-relaxed other-text-muted">
+                        {movie.note}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         <!-- Photos -->
         {other.photos && other.photos.length > 0 && (
           <div>
@@ -73,7 +108,7 @@ if (!other) return;
                     />
                   </div>
                   {photo.caption && (
-                    <p class="px-3 py-3 text-sm text-gray-700 other-text-muted">{photo.caption}</p>
+                    <p class="px-2 py-1 text-sm text-gray-800 other-text-muted">{photo.caption}</p>
                   )}
                 </div>
               ))}
