@@ -12,13 +12,13 @@ if (!other) return;
       <!-- Titre -->
       <div class="lg:col-span-4">
         <h2 class="text-1xl sm:text-2xl md:text-3xl font-medium text-gray-900">
-          other things!
+          Other things!
         </h2>
         <div class="w-[75px] h-[5px] mt-2 rounded-full" style={`background-color: ${siteConfig.accentColor}`} />
       </div>
 
       <!-- Contenu -->
-      <div class="lg:col-span-8 space-y-14">
+      <div class="lg:col-span-8 space-y-10">
 
         <!-- Intro -->
         {other.intro && (
@@ -30,7 +30,7 @@ if (!other) return;
         <!-- Livres -->
         {other.books && other.books.length > 0 && (
           <div>
-            <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> some of my favorite books </h3>
+            <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> some of my favorite books ☆</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.books.map((book) => (
                 <div class="book-card flex items-center gap-4 p-2 rounded border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
@@ -126,7 +126,7 @@ if (!other) return;
           </div>
         )}
 
-        <!-- Photos -->
+        <!-- Photos 
         {other.photos && other.photos.length > 0 && (
           <div>
             <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> some photos </h3>
@@ -147,7 +147,7 @@ if (!other) return;
               ))}
             </div>
           </div>
-        )}
+        )} -->
 
       </div>
     </div>

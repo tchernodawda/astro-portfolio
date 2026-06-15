@@ -273,22 +273,10 @@ export const siteConfig = {
         note: "A heartwarming journey through modern history.",
       },
       {
-        title: "The Good Doctor",
-        director: "David Shore",
-        poster: "https://m.media-amazon.com/images/M/MV5BZjY0ZWNkNjMtYzdkOC00MmM4LThjYzUtN2UyZWMxODk0ZjhiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-        note: "A medical drama about talent and resilience.",
-      },
-      {
         title: "C'est la vie !",
         director: "Marguerite Abouet",
         poster: "https://www.cestlavie.tv/wp-content/uploads/2024/02/Webserie.jpg",
         note: "A series celebrating community and resilience.",
-      },
-      {
-        title: "Borom Sarret",
-        director: "Ousmane Sembène",
-        poster: "https://m.media-amazon.com/images/M/MV5BNGEwNzk2N2EtZGM2OC00YjU0LTk0ZGUtYmZiOWI2YTRiZjlmXkEyXkFqcGc@._V1_.jpg",
-        note: "A landmark portrait of postcolonial Dakar.",
       },
       {
         title: "Soul",
@@ -314,7 +302,7 @@ export const siteConfig = {
       {
         name: "3Blue1Brown",
         logo: "https://yt3.googleusercontent.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Ai and Mathematics explained with stunning visuals and intuitive storytelling.",
+        description: "Mathematics explained with stunning visuals and intuitive storytelling.",
         url: "https://www.youtube.com/@3blue1brown",
       },
       {
@@ -356,7 +344,7 @@ export const siteConfig = {
       {
         name: "Big Think",
         logo: "https://yt3.googleusercontent.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Thought-provoking discussions with leading thinkers on science, philosophy, and culture.",
+        description: "Thought-provoking discussions with leading thinkers on science, philosophy, culture.",
         url: "https://www.youtube.com/@BigThink",
       },
     ],
