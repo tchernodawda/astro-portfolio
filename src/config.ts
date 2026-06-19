@@ -194,7 +194,7 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Beyond coding, I enjoy reading books, exploring cinema, and photography. These passions fuel my creativity, shape my perspective, and inspire the way I learn, create, and connect with the world.",
+    intro: "Beyond coding, I enjoy reading books, exploring cinema, photography, and diving into general knowledge. I’m passionate about discovering new ideas, cultures, and historical facts. These passions fuel my creativity, broaden my perspective, and inspire the way I learn, create, and connect with the world.",
 
     books: [
       {
