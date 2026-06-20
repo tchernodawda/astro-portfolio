@@ -11,10 +11,11 @@ export const siteConfig = {
   },
 
   aboutMe: [
-    "Always curious and eager to learn, i'm a final-year Computer Science Engineering student with a strong interest in Artificial Intelligence, Data Science, Mathematics, and Innovation. I constantly seek to challenge myself through complex technical projects and research-oriented work.",
+    "Always curious and eager to learn, I'm a Computer Science Engineer with a strong interest in Artificial Intelligence, Natural Language Processing (NLP), and Data Science. I enjoy exploring how intelligent systems can solve real-world problems and continuously strive to deepen my knowledge in these fields.",
+    "I constantly seek to challenge myself through complex technical projects, research-oriented work, and hands-on experimentation. I am driven by a passion for building impactful solutions, embracing new technologies, and continuously expanding my skills through learning and innovation."
   ],
 
-  skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "Data Engineering", "Cloud Computing", "Research",],
+  skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "NLP", "Data Engineering", "Cloud Computing", "Research",],
 
   skillsIntro: "My expertise is built through hands-on academic projects, professional internships, and certifications. Every technology presented here has been used in real-world environments, enabling me to design solutions and strengthen my practical knowledge.",
 
@@ -60,9 +61,9 @@ export const siteConfig = {
      {
       name: "Ilam: End-to-end Data Lakehouse platform with agentic intelligence",
       description:
-        "Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
+        "Open source Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
       link: "https://github.com/tchernodawda/ilam.git",
-      skills: ["Docker","MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph"],
+      skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
     },
     {
       name: "Séet: Multimodal Financial Document Intelligence System",
@@ -81,14 +82,14 @@ export const siteConfig = {
     {
       name: "Artify: Neural Style Transfer Implementation",
       description:
-        "PyTorch implementation of NST (Gatys et al. 2016) · VGG19 feature extraction, Gram matrix style loss, L-BFGS optimisation",
+        "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016) · VGG19 feature extraction, Gram matrix style loss, L-BFGS optimisation",
       link: "https://github.com/tchernodawda/artify.git",
       skills: ["Docker", "PyTorch", "Neural Networks", "VGG19","Gram Matrix", "L-BFGS", "Streamlit"],
     },
     {
       name: "Tontuma: Visual Question Answering App",
       description:
-        "Streamlit Visual Question Answering (VQA) app powered by ViLT: upload an image, ask a question, get an instant answer",
+        "Streamlit Visual Question Answering (VQA) app powered by  Visual-and-Language-Transformer (ViLT): upload an image, ask a question, get an instant answer",
       link: "https://github.com/tchernodawda/tontuma.git",
       skills: ["Python", "ViLT", "Streamlit", "VQA"],
     },
@@ -140,12 +141,23 @@ export const siteConfig = {
     {
       school: "Ecole Polytechnique de Thiès (EPT)",
       degree: "Engineering Degree in Computer Science",
-      dateRange: "Jan 2022 - Jul 2026",
+      dateRange: "Jan 2024 - Jul 2026",
       achievements: [
         "Strong emphasis on practical projects and internships in real-world settings",
         "High-level coursework in algorithms, data science, machine learning, and distributed systems",
-        "Foundation in mathematics, statistics, and computer science principles",
+        "Graduated with honors and distinction",
         "Activities: academic quiz competitions, fablab manager, student journalism, and athletics",
+      ],
+    },
+    {
+      school: "Ecole Polytechnique de Thiès (EPT)",
+      degree: "Scientific Preparatory Classes",
+      dateRange: "Jan 2022 - Jul 2023",
+      achievements: [
+        "Intensive two-year program preparing for engineering degree programs",
+        "Foundation in mathematics, physics, statistics, and computer science principles",
+        "Graduated with honors and distinction",
+        "Activities: academic quiz competitions, athletics",
       ],
     },
     {
@@ -156,7 +168,6 @@ export const siteConfig = {
         "Selective excellence program",
         "High-level coursework in advanced mathematics and physics",
         "Graduated with honors and distinction",
-        "Awarded a national distinction in History at the Concours Général Sénégalais",
         "Activities: academic quiz competitions, athletics",
       ],
     },
