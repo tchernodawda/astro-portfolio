@@ -12,6 +12,7 @@ export const siteConfig = {
 
   aboutMe: [
     "Always curious and eager to learn, I'm a Computer Science Engineer with a strong interest in Artificial Intelligence, Natural Language Processing (NLP), and Data Science. I enjoy exploring how intelligent systems can solve real-world problems and continuously strive to deepen my knowledge in these fields.",
+    
     "I constantly seek to challenge myself through complex technical projects, research-oriented work, and hands-on experimentation. I am driven by a passion for building impactful solutions, embracing new technologies, and continuously expanding my skills through learning and innovation."
   ],
 
