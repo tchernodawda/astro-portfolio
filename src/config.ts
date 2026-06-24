@@ -291,6 +291,12 @@ export const siteConfig = {
         note: "A series celebrating community and resilience.",
       },
       {
+        title: "Samuel",
+        director: "Emilie Tronche",
+        poster: "https://lesvalseurs.com/wp/wp-content/uploads/2024/02/AFFICHE_SAMUEL_260224-733x1024.jpg",
+        note: "A coming-of-age story about the innocence and challenges of youth.",
+      },
+      {
         title: "Soul",
         director: "Pete Docter, Kemp Powers",
         poster: "https://www.awn.com/sites/default/files/styles/original/public/image/attached/1050958-soul1-1200.jpg?itok=ibB2Oopa",
@@ -358,6 +364,18 @@ export const siteConfig = {
         logo: "https://yt3.googleusercontent.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s176-c-k-c0x00ffffff-no-rj-mo",
         description: "Thought-provoking discussions with leading thinkers on science, philosophy, culture.",
         url: "https://www.youtube.com/@BigThink",
+      },
+      {
+        name: "Newsthink",
+        logo: "https://yt3.ggpht.com/wbWDwTJ49RDlVsxwcBDnsMETGvN2hjuVsmw1AaUULemzb4i8H2gk7a316GhgDyAF9kq5igdOtjE=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "In-depth analysis of current events, politics, and global issues.",
+        url: "https://www.youtube.com/@Newsthink",
+      },
+      {
+        name: "The School of Life",
+        logo: "https://yt3.googleusercontent.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s160-c-k-c0x00ffffff-no-rj",
+        description: "Thoughtful content on life's big questions, philosophy, and personal development.",
+        url: "https://www.youtube.com/@TheSchoolofLifetv",
       },
     ],
 
