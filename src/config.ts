@@ -154,7 +154,7 @@ export const siteConfig = {
   },
   {
     school: "Lycée Scientifique d’Excellence de Diourbel",
-    degree: "Scientific Baccalaureate (High School Diploma)",
+    degree: "High School Diploma Mathematics & Physics",
     dateRange: "2019 - 2021",
     achievements: [
       "Selective excellence program focused on advanced mathematics and physics",
