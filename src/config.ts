@@ -226,7 +226,7 @@ export const siteConfig = {
       {
         title: "Amkoullel, l'enfant peul",
         author: "Amadou Hampâté Bâ",
-        cover: "https://lesateliersactessud.fr/wp-content/uploads/2022/03/couv_amkoullel_ok.png",
+        cover: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdcnEtOaqjpvuABF5p3F8pD6zujZqOkdUFmNqX6Ml0NK4uK_7XJL5QIFg&s=10",
         note: "A gripping tale of childhood and cultural identity.",
       },
       {
