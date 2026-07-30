@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Tcherno",
-  title: "Junior Data & AI Engineer",
+  title: "Computer Science Engineer | AI and Data engineering | AI Research enthusiast",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
@@ -11,7 +11,7 @@ export const siteConfig = {
   },
 
   aboutMe: [
-    "Always curious and eager to learn, I'm a Computer Science Engineer with a strong interest in Artificial Intelligence, Natural Language Processing (NLP), and Data Science. I enjoy exploring how intelligent systems can solve real-world problems and continuously strive to deepen my knowledge in these fields.",
+    "Always curious and eager to learn, i'm a Computer Science Engineer with a strong interest in Artificial Intelligence, Natural Language Processing (NLP), and Data Science. I enjoy exploring how intelligent systems can solve real-world problems and continuously strive to deepen my knowledge in these fields.",
     
     "I constantly seek to challenge myself through complex technical projects, research-oriented work, and hands-on experimentation. I am driven by a passion for building impactful solutions, embracing new technologies, and continuously expanding my skills through learning and innovation."
   ],
@@ -60,21 +60,21 @@ export const siteConfig = {
   
   projects: [
      {
-      name: "Ilam: End-to-end Data Lakehouse platform with agentic intelligence",
+      name: "Ilam: AI-Augmented Data Lakehouse Platform",
       description:
         "Open source Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
       link: "https://github.com/tchernodawda/ilam.git",
       skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
     },
     {
-      name: "Séet: Multimodal Financial Document Intelligence System",
+      name: "Séet: Semantic Enterprise Search Engine",
       description:
         "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis and question answering",
       link: "https://github.com/tchernodawda/seet.git",
       skills: ["Docker", "Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-      name: "Graphlens: Data Lineage & Metadata Management Web Application",
+      name: "Graphlens: Data Lineage Visualization Platform",
       description:
         "Web application for managing and visualizing data table metadata and lineage relationships, backed by a Neo4j graph database",
       link: "https://github.com/tchernodawda/graphlens.git",
@@ -88,31 +88,24 @@ export const siteConfig = {
       skills: ["Docker", "PyTorch", "Neural Networks", "VGG19","Gram Matrix", "L-BFGS", "Streamlit"],
     },
     {
-      name: "Tontuma: Visual Question Answering App",
+      name: "Tontuma: Visual Question Answering Platform",
       description:
         "Streamlit Visual Question Answering (VQA) app powered by  Visual-and-Language-Transformer (ViLT): upload an image, ask a question, get an instant answer",
       link: "https://github.com/tchernodawda/tontuma.git",
       skills: ["Python", "ViLT", "Streamlit", "VQA"],
-    },
-    {
-      name: "Olist Segmentation: Customer Segmentation for an E-commerce Platform",
-      description:
-        "Complete machine learning pipeline for customer segmentation using enriched RFM features and KMeans clustering on 93K clients, with MLflow tracking and FastAPI deployment",
-      link: "https://github.com/tchernodawda/olist-customer-segmentation.git",
-      skills: ["Python", "CI/CD", "Docker", "KMeans", "RFM features","MLflow", "fastAPI"],
     },
   ],
 
   experience: [
     {
       company: "Sonatel ~ Orange",
-      title: "Data & AI Engineering Intern",
-      dateRange: "01/2026 - Present",
+      title: "Junior Data & AI Engineer",
+      dateRange: "01/2026 - 06/2026",
       bullets: [
-      "Designed and implemented a modern end-to-end Data Lakehouse architecture integrating storage, distributed querying, semantic transformation, and orchestration layers.",
-      "Built an open-source stack combining MinIO (immutable object storage), Trino (distributed query engine), dbt (semantic transformation), and Apache Airflow (workflow orchestration).",
-      "Introduced an agentic intelligence layer to move beyond static orchestration, enabling dynamic, adaptive, and resilient data pipeline management.",
-      "Led the development of a custom agentic orchestration framework that monitors pipeline health, detects anomalies, and autonomously adapts execution strategies to ensure reliability and performance.",
+        "Designed and implemented an end-to-end Data Lakehouse architecture integrating scalable storage, distributed analytics, semantic transformations, and workflow orchestration.",
+        "Built an open-source data platform based on MinIO, Trino, dbt, and Apache Airflow.",
+        "Integrated an agentic AI layer to enable adaptive pipeline monitoring, autonomous orchestration, and intelligent decision-making.",
+        "Developed a custom multi-agent orchestration framework for pipeline supervision, anomaly detection, and autonomous workflow optimization.",
       ],
     },
     {
@@ -120,9 +113,9 @@ export const siteConfig = {
       title: "AI Engineering Intern",
       dateRange: "07/2025 - 12/2025",
       bullets: [
-        "Designed and implemented a RAG engine to enable augmented semantic search within the MAXIN mobile application.",
-        "Developed a document ingestion and indexing pipeline integrating storage, parsing, embedding, retrieval, and evaluation components.",
-        "Worked on optimizing retrieval accuracy, document chunking strategies, and evaluation metrics to improve answer relevance and reliability.",
+        "Designed and implemented a Retrieval-Augmented Generation (RAG) engine for semantic search within the MAXIN mobile application.",
+        "Developed an end-to-end document ingestion and indexing pipeline covering parsing, embedding, storage, retrieval, and evaluation.",
+        "Improved retrieval performance through optimized chunking strategies, retrieval techniques, and LLM-based evaluation.",
       ],
     },
     {
@@ -130,49 +123,47 @@ export const siteConfig = {
       title: "Data Engineering Intern",
       dateRange: "07/2024 - 11/2024",
       bullets: [
-        "Designed and implemented a data lineage web application to manage and visualize database dependencies and metadata across the organization.",
-        "Modeled complex data relationships using a graph database architecture (Neo4j) to ensure data traceability and governance.",
-        "Developed backend logic and graph queries to track data flows, transformations, and interdependencies across systems.",
-        "Built an interactive web interface to enable visualization and exploration of data lineage paths.",
+        "Designed and developed a data lineage web application for visualizing database dependencies and metadata.",
+        "Modeled enterprise data relationships using Neo4j to strengthen data traceability and governance.",
+        "Implemented backend services and graph queries to track data flows and transformations across systems.",
+        "Built an interactive interface for exploring lineage graphs and data dependencies.",
       ],
     },
   ],
 
   education: [
-    {
-      school: "Ecole Polytechnique de Thiès (EPT)",
-      degree: "Engineering Degree in Computer Science",
-      dateRange: "Jan 2024 - Jul 2026",
-      achievements: [
-        "Strong emphasis on practical projects and internships in real-world settings",
-        "High-level coursework in algorithms, data science, machine learning, and distributed systems",
-        "Graduated with honors and distinction",
-        "Activities: academic quiz competitions, fablab manager, student journalism, and athletics",
-      ],
-    },
-    {
-      school: "Ecole Polytechnique de Thiès (EPT)",
-      degree: "Scientific Preparatory Classes",
-      dateRange: "Jan 2022 - Jul 2023",
-      achievements: [
-        "Intensive two-year program preparing for engineering degree programs",
-        "Foundation in mathematics, physics, statistics, and computer science principles",
-        "Graduated with honors and distinction",
-        "Activities: academic quiz competitions, athletics",
-      ],
-    },
-    {
-      school: "Lycée Scientifique d’Excellence (LSED)",
-      degree: "Scientific Baccalaureate",
-      dateRange: "Jan 2019 - Jul 2021",
-      achievements: [
-        "Selective excellence program",
-        "High-level coursework in advanced mathematics and physics",
-        "Graduated with honors and distinction",
-        "Activities: academic quiz competitions, athletics",
-      ],
-    },
-  ],
+  {
+    school: "École Polytechnique de Thiès (EPT)",
+    degree: "Engineering Degree in Computer Science",
+    dateRange: "Jan 2024 - Jul 2026",
+    achievements: [
+      "Comprehensive engineering curriculum with a strong emphasis on software engineering, AI, and data engineering.",
+      "Completed industry internships and hands-on engineering projects in Data & AI.",
+      "Graduated with Honors.",
+      "Activities: Junior Polytech Competition, student journalism, Student Union.",
+    ],
+  },
+  {
+    school: "École Polytechnique de Thiès (EPT)",
+    degree: "Preparatory Classes for Engineering Studies",
+    dateRange: "Jan 2022 - Jul 2023",
+    achievements: [
+      "Intensive foundation in mathematics, physics, statistics, and engineering sciences.",
+      "Graduated with Honors.",
+      "Activities: Fablab Manager, academic quiz competitions, athletics.",
+    ],
+  },
+  {
+    school: "Lycée Scientifique d’Excellence de Diourbel",
+    degree: "Scientific Baccalaureate (High School Diploma)",
+    dateRange: "Jan 2019 - Jul 2021",
+    achievements: [
+      "Selective excellence program focused on advanced mathematics and physics.",
+      "Recipient of the National History Prize at the Concours Général Sénégalais.",
+      "Activities: Mathematics & Physics Club and academic quiz competitions.",
+    ],
+  },
+],
 
   certifications: [
     {
@@ -206,7 +197,7 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Beyond coding, I enjoy reading books, exploring cinema, photography, and diving into general knowledge. I’m passionate about discovering new ideas, cultures, and historical facts. These passions fuel my creativity, broaden my perspective, and inspire the way I learn, create, and connect with the world.",
+    intro: "Outside of technology, you'll often find me reading, watching films, taking photographs, or exploring history and science. I'm driven by curiosity and a passion for learning, always seeking new ideas and perspectives that challenge my thinking and inspire creativity.",
 
     books: [
       {
@@ -214,12 +205,6 @@ export const siteConfig = {
         author: "Albert Camus",
         cover: "https://cdn1.booknode.com/book_cover/603/letranger-603252-264-432.webp",
         note: "A classic novel about absurdity and alienation.",
-      },
-      {
-        title: "Des souris et des hommes",
-        author: "John Steinbeck",
-        cover: "https://static.fnac-static.com/multimedia/PE/Images/FR/NR/b2/c8/03/247986/1507-1/tsp20260102084445/Des-souris-et-des-hommes.jpg",
-        note: "A touching story of friendship and dreams.",
       },
       {
         title: "La vague",
@@ -234,28 +219,22 @@ export const siteConfig = {
         note: "A moving story of love, identity, and belonging.",
       },
       {
-        title: "Les bouts de bois de Dieu",
-        author: "Sembène Ousmane",
-        cover: "https://images.epagine.fr/814/9782266245814_1_75.jpg",
-        note: "A powerful novel about solidarity and resistance.",
-      },
-      {
-        title: "Soufi mon amour",
-        author: "Elif Shafak",
-        cover: "https://cdn1.booknode.com/book_cover/1027/full/soufi-mon-amour-1027261.jpg",
-        note: "A spiritual journey through love and wisdom.",
-      },
-      {
         title: "La guérison des âmes",
         author: "Ibn Jawzi",
         cover: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaCa3cAxzx90cPkr-oGSJz1hBLke1MdwG2NHCYuvI2uAL5Y-hF",
         note: "A guide to spiritual growth and self-reflection.",
       },
       {
-        title: "Vents d'est, vents d'ouest",
-        author: "Pearl S. Buck",
-        cover: "https://www.babelio.com/couv/CVT_4197_547221.jpg",
-        note: "A story of tradition and cultural change.",
+        title: "Amkoullel, l'enfant peul",
+        author: "Amadou Hampâté Bâ",
+        cover: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaCa3cAxzx90cPkr-oGSJz1hBLke1MdwG2NHCYuvI2uAL5Y-hF",
+        note: "A gripping tale of childhood and cultural identity.",
+      },
+      {
+        title: "Les bouts de bois de Dieu",
+        author: "Sembène Ousmane",
+        cover: "https://images.epagine.fr/814/9782266245814_1_75.jpg",
+        note: "A powerful novel about solidarity and resistance.",
       },
     ],
 
@@ -267,34 +246,10 @@ export const siteConfig = {
         note: "A stunning journey through space and time.",
       },
       {
-        title: "Parasite",
-        director: "Bong Joon Ho",
-        poster: "https://image.tmdb.org/t/p/original/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg",
-        note: "A sharp critique of social inequality.",
-      },
-      {
         title: "Guelwaar",
         director: "Ousmane Sembène",
         poster: "https://m.media-amazon.com/images/M/MV5BNDFlMzQwNzItZjM3Ni00NmZkLTliZTQtNjVhYzBiMTIwZjllXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
         note: "A bold reflection on identity and dignity.",
-      },
-      {
-        title: "Forrest Gump",
-        director: "Robert Zemeckis",
-        poster: "https://m.media-amazon.com/images/M/MV5BNDYwNzVjMTItZmU5YS00YjQ5LTljYjgtMjY2NDVmYWMyNWFmXkEyXkFqcGc@._V1_.jpg",
-        note: "A heartwarming journey through modern history.",
-      },
-      {
-        title: "C'est la vie !",
-        director: "Marguerite Abouet",
-        poster: "https://www.cestlavie.tv/wp-content/uploads/2024/02/Webserie.jpg",
-        note: "A series celebrating community and resilience.",
-      },
-      {
-        title: "Samuel",
-        director: "Emilie Tronche",
-        poster: "https://lesvalseurs.com/wp/wp-content/uploads/2024/02/AFFICHE_SAMUEL_260224-733x1024.jpg",
-        note: "A coming-of-age story about the innocence and challenges of youth.",
       },
       {
         title: "Soul",
@@ -308,12 +263,6 @@ export const siteConfig = {
         poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
         note: "A charming story of friendship and freedom.",
       },
-      {
-        title: "Onward",
-        director: "Dan Scanlon",
-        poster: "https://m.media-amazon.com/images/M/MV5BODYyM2I0YTItODA2MC00NDc0LTgyZmEtODM1MWQwZmY4YzY4XkEyXkFqcGc@._V1_.jpg",
-        note: "A magical quest about family and brotherhood.",
-      },
     ],
 
     youtubeChannels: [
@@ -322,12 +271,6 @@ export const siteConfig = {
         logo: "https://yt3.googleusercontent.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s176-c-k-c0x00ffffff-no-rj-mo",
         description: "Mathematics explained with stunning visuals and intuitive storytelling.",
         url: "https://www.youtube.com/@3blue1brown",
-      },
-      {
-        name: "Veritasium",
-        logo: "https://yt3.googleusercontent.com/7vCbvtCqtjQ3YLgsJt7Y952MQV1sBvhllSCSxHP8_sVZdcPCBrITfhkN2RdyCuwPnsByq-1GoA=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Fascinating science experiments and counterintuitive ideas about the world.",
-        url: "https://www.youtube.com/@veritasium",
       },
       {
         name: "Arte",
@@ -348,34 +291,16 @@ export const siteConfig = {
         url: "https://www.youtube.com/@Corandemoncœur",
       },
       {
-        name: "Mosquée Mirail-Toulouse",
-        logo: "https://yt3.googleusercontent.com/9NbbAXZKMP4e2MyX7x028HP61dhJowxXVKYJ2vwvpSsJ_-9kGAspaWCTBirykzwhE6tMxcCE4w=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "A vibrant community space for spiritual reflection and learning.",
-        url: "https://www.youtube.com/@MosqueeMirailToulouse",
-      },
-      {
         name: "Rabbit Hole",
         logo: "https://yt3.googleusercontent.com/L3Twb25UBCaXaiI84eh_Jh2sjT_dmoYBN2XBTZ49GumTjQatJbbJJWxvuNdOzOcni8V5eeNr=s176-c-k-c0x00ffffff-no-rj-mo",
         description: "In-depth explorations of internet culture, technology, and society.",
         url: "https://www.youtube.com/@RabbitHole",
       },
       {
-        name: "Big Think",
-        logo: "https://yt3.googleusercontent.com/QWMOoT-7-bivHzD5AvaxHtC2aDl6tUjzAlsKsMo98EmOYfUUFpZGkKaDbA555fNqjqklJHeSjGc=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Thought-provoking discussions with leading thinkers on science, philosophy, culture.",
-        url: "https://www.youtube.com/@BigThink",
-      },
-      {
-        name: "Newsthink",
-        logo: "https://yt3.ggpht.com/wbWDwTJ49RDlVsxwcBDnsMETGvN2hjuVsmw1AaUULemzb4i8H2gk7a316GhgDyAF9kq5igdOtjE=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "In-depth analysis of current events, politics, and global issues.",
-        url: "https://www.youtube.com/@Newsthink",
-      },
-      {
-        name: "The School of Life",
-        logo: "https://yt3.googleusercontent.com/ytc/AIdro_ldJz69qUu_3sEO5c-lO5Cevt7X2gUE2YQ11iWAC-6TZFU=s160-c-k-c0x00ffffff-no-rj",
-        description: "Thoughtful content on life's big questions, philosophy, and personal development.",
-        url: "https://www.youtube.com/@TheSchoolofLifetv",
+        name: "Mosquée Mirail-Toulouse",
+        logo: "https://yt3.googleusercontent.com/9NbbAXZKMP4e2MyX7x028HP61dhJowxXVKYJ2vwvpSsJ_-9kGAspaWCTBirykzwhE6tMxcCE4w=s176-c-k-c0x00ffffff-no-rj-mo",
+        description: "A vibrant community space for spiritual reflection and learning.",
+        url: "https://www.youtube.com/@MosqueeMirailToulouse",
       },
     ],
 

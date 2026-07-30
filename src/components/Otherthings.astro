@@ -33,7 +33,7 @@ if (!other) return;
             <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle">Some of my favorite books ☆</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.books.map((book) => (
-                <div class="book-card flex items-center gap-4 p-2 rounded border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
+                <div class="book-card flex items-center gap-4 p-2 border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
                   {book.cover && (
                     <div class="w-16 flex-shrink-0 overflow-hidden shadow-sm">
                       <img
@@ -47,7 +47,6 @@ if (!other) return;
                     <p class="font-semibold text-gray-900 text-sm leading-snug other-book-title">
                       {book.title}
                     </p>
-                    <p class="text-sm text-gray-600 mt-1 other-text-muted">by {book.author}</p>
                     {book.note && (
                       <p class="text-xs text-gray-850 mt-1 other-text-muted">{book.note}</p>
                     )}
@@ -61,7 +60,7 @@ if (!other) return;
         <!-- Films -->
         {other.movies && other.movies.length > 0 && (
           <div>
-            <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> Films and series that i recommend</h3>
+            <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> Films that i recommend</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.movies.map((movie) => (
                 <div class="book-card flex items-center gap-5 p-2 border border-gray-200 bg-gray-50 transition-all duration-200 hover:shadow-md">
@@ -77,9 +76,6 @@ if (!other) return;
                   <div class="min-w-0">
                     <p class="font-semibold text-gray-900 text-sm leading-snug other-book-title">
                       {movie.title}
-                    </p>
-                    <p class="text-sm text-gray-600 mt-1 other-text-muted">
-                      by {movie.director}
                     </p>
                     {movie.note && (
                       <p class="text-xs text-gray-850 mt-1 leading-relaxed other-text-muted">
