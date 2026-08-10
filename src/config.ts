@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Tcherno",
-  title: "Computer Science engineer • AI and Data engineering • AI Research enthusiast",
+  title: "Junior AI & Data Engineer • AI Research Enthusiast",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
