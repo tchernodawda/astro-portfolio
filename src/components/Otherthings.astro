@@ -48,7 +48,7 @@ if (!other) return;
                       {book.title}
                     </p>
                     <p class="text-xs text-gray-850 mt-1 other-text-muted">
-                      {book.author}
+                     by {book.author}
                     </p>
                     {book.note && (
                       <p class="text-xs text-gray-850 mt-1 other-text-muted">{book.note}</p>
@@ -77,8 +77,11 @@ if (!other) return;
                     </div>
                   )}
                   <div class="min-w-0">
-                    <p class="font-semibold text-gray-900 text-sm leading-snug other-book-title">
+                    <p class="font-bold text-gray-900 text-sm leading-snug other-book-title">
                       {movie.title}
+                    </p>
+                    <p class="text-xs text-gray-850 mt-1 other-text-muted">
+                      directed by {movie.director}    
                     </p>
                     {movie.note && (
                       <p class="text-xs text-gray-850 mt-1 leading-relaxed other-text-muted">
@@ -112,7 +115,7 @@ if (!other) return;
                     />
                   </div>
                   <div class="min-w-0">
-                    <p class="font-semibold text-gray-900 text-sm other-book-title">
+                    <p class="font-bold text-gray-900 text-sm other-book-title">
                       {channel.name}
                     </p>
                     <p class="text-xs text-gray-800 mt-1 leading-relaxed other-text-muted">
@@ -125,10 +128,10 @@ if (!other) return;
           </div>
         )}
 
-        <!-- Photos 
+        <!-- Photos -->
         {other.photos && other.photos.length > 0 && (
           <div>
-            <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle"> some photos </h3>
+            <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle">Through my lens:</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               {other.photos.map((photo) => (
                 <div class="photo-card rounded overflow-hidden border border-gray-200 group">
@@ -146,7 +149,7 @@ if (!other) return;
               ))}
             </div>
           </div>
-        )} -->
+        )} 
 
       </div>
     </div>
