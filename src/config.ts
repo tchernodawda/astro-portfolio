@@ -57,63 +57,63 @@ export const siteConfig = {
   ],
   
   projects: [
-     {
+    {
       name: "Ilam: AI-Augmented Data Lakehouse Platform",
       description:
-        "Open source Data Lakehouse platform designed to unify high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration",
+        "Open source Data Lakehouse platform built at Sonatel to replace a Cloudera-based infrastructure, unifying high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration through a Medallion architecture, a LangGraph-powered multi-agent layer, and a full-stack observability-driven portal",
       link: "https://github.com/tchernodawda/ilam.git",
       skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
     },
-    {
+   {
       name: "Séet: Semantic Enterprise Search Engine",
       description:
-        "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis and question answering",
+        "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis and question answering, combining dense semantic retrieval with vision-language understanding to extract insights from text, tables, and charts embedded in enterprise documents, indexed through ChromaDB and OpenSearch and evaluated end-to-end with the RAGAS framework",
       link: "https://github.com/tchernodawda/seet.git",
       skills: ["Docker", "Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-      name: "Graphlens: Data Lineage Visualization Platform",
-      description:
-        "Web application for managing and visualizing data table metadata and lineage relationships, backed by a Neo4j graph database",
-      link: "https://github.com/tchernodawda/graphlens.git",
-      skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
+    name: "Graphlens: Data Lineage Visualization Platform",
+    description:
+      "Web application for managing and visualizing data table metadata and lineage relationships, modeling entities and dependencies as a property graph in Neo4j and traversing them with Cypher queries to surface upstream and downstream impact across complex data pipelines through an interactive Django-based interface",
+    link: "https://github.com/tchernodawda/graphlens.git",
+    skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
     },
     {
-      name: "Artify: Neural Style Transfer Implementation",
-      description:
-        "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016) · VGG19 feature extraction, Gram matrix style loss, L-BFGS optimisation",
-      link: "https://github.com/tchernodawda/artify.git",
-      skills: ["Docker", "PyTorch", "Neural Networks", "VGG19","Gram Matrix", "L-BFGS", "Streamlit"],
+    name: "Artify: Neural Style Transfer Implementation",
+    description:
+      "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016), extracting hierarchical content and style representations from a pretrained VGG19 network, computing style loss via Gram matrices, and iteratively optimizing the generated image with L-BFGS, wrapped in a Streamlit interface for interactive experimentation",
+    link: "https://github.com/tchernodawda/artify.git",
+    skills: ["Docker", "PyTorch", "Neural Networks", "VGG19", "Gram Matrix", "L-BFGS", "Streamlit"],
     },
     {
-      name: "Tontuma: Visual Question Answering Platform",
-      description:
-        "Streamlit Visual Question Answering (VQA) app powered by  Visual-and-Language-Transformer (ViLT): upload an image, ask a question, get an instant answer",
-      link: "https://github.com/tchernodawda/tontuma.git",
-      skills: ["Python", "ViLT", "Streamlit", "VQA"],
+    name: "Tontuma: Visual Question Answering Platform",
+    description:
+      "Streamlit Visual Question Answering (VQA) app powered by the Visual-and-Language Transformer (ViLT), jointly encoding image patches and natural language questions through a unified transformer architecture to deliver instant answers grounded in visual content, with no separate object-detection pipeline required",
+    link: "https://github.com/tchernodawda/tontuma.git",
+    skills: ["Python", "ViLT", "Streamlit", "VQA"],
     },
   ],
 
   experience: [
     {
-      company: "Sonatel ~ Orange",
-      title: "Junior Data & AI Engineer",
-      dateRange: "01/2026 - 06/2026",
-      bullets: [
-        "Designed and implemented an end-to-end Data Lakehouse architecture integrating scalable storage, distributed analytics, semantic transformations, and workflow orchestration.",
-        "Built an open-source data platform based on MinIO, Trino, dbt, and Apache Airflow.",
-        "Integrated an agentic AI layer to enable adaptive pipeline monitoring, autonomous orchestration, and intelligent decision-making.",
-        "Developed a custom multi-agent orchestration framework for pipeline supervision, anomaly detection, and autonomous workflow optimization.",
-      ],
+    company: "Sonatel ~ Orange",
+    title: "Junior Data & AI Engineer",
+    dateRange: "01/2026 - 06/2026",
+    bullets: [
+      "Designed and implemented an end-to-end Data Lakehouse architecture built on a Medallion pattern (Bronze/Silver/Gold), integrating scalable object storage, distributed query engines, streaming ingestion, semantic transformations, and workflow orchestration to replace a legacy Cloudera-based infrastructure.",
+      "Built an open-source data platform based on MinIO, Trino, Apache Iceberg, dbt, Apache Airflow, Kafka, and Flink, spanning 18 containerized services and covering ingestion, storage, transformation, and observability layers.",
+      "Integrated an agentic AI layer using LangGraph to enable adaptive pipeline monitoring, autonomous orchestration, and intelligent decision-making across the data platform.",
+      "Developed a custom multi-agent orchestration framework, based on a four-agent ReAct paradigm, for pipeline supervision, anomaly detection, and autonomous workflow optimization.",
+    ],
     },
     {
       company: "Sonatel ~ Orange",
       title: "AI Engineering Intern",
       dateRange: "07/2025 - 12/2025",
       bullets: [
-        "Designed and implemented a Retrieval-Augmented Generation (RAG) engine for semantic search within the MAXIN mobile application.",
-        "Developed an end-to-end document ingestion and indexing pipeline covering parsing, embedding, storage, retrieval, and evaluation.",
-        "Improved retrieval performance through optimized chunking strategies, retrieval techniques, and LLM-based evaluation.",
+        "Designed and implemented a Retrieval-Augmented Generation (RAG) engine for semantic search within the MAXIN mobile application, enabling natural-language querying over enterprise content.",
+        "Developed an end-to-end document ingestion and indexing pipeline covering parsing, chunking, embedding, vector storage, retrieval, and automated evaluation.",
+        "Improved retrieval performance through optimized chunking strategies, hybrid retrieval techniques, and systematic LLM-based evaluation of answer relevance and faithfulness.",
       ],
     },
     {
@@ -121,22 +121,22 @@ export const siteConfig = {
       title: "Data Engineering Intern",
       dateRange: "07/2024 - 11/2024",
       bullets: [
-        "Designed and developed a data lineage web application for visualizing database dependencies and metadata.",
-        "Modeled enterprise data relationships using Neo4j to strengthen data traceability and governance.",
-        "Implemented backend services and graph queries to track data flows and transformations across systems.",
-        "Built an interactive interface for exploring lineage graphs and data dependencies.",
+        "Designed and developed a data lineage web application for visualizing database dependencies and metadata across enterprise systems.",
+        "Modeled enterprise data relationships as a property graph in Neo4j, strengthening data traceability and governance capabilities.",
+        "Implemented Django backend services and Cypher graph queries to track data flows and transformations across systems.",
+        "Built an interactive interface for exploring lineage graphs and navigating data dependencies visually.",
       ],
     },
   ],
 
-  education: [
+ education: [
   {
     school: "École Polytechnique de Thiès (EPT)",
     degree: "Engineering Degree in Computer Science",
     dateRange: "2024 - 2026",
     achievements: [
-      "Comprehensive engineering curriculum with a strong emphasis on software engineering, AI, and data engineering",
-      "Completed industry internships and hands-on engineering projects in Data & AI",
+      "Comprehensive engineering curriculum specializing in Computer Science and Telecommunications, with a strong emphasis on software engineering, artificial intelligence, and data engineering",
+      "Completed industry internships and hands-on engineering projects in Data & AI at Sonatel/Orange Sénégal, culminating in a final-year Data Lakehouse platform project",
       "Activities: Junior Polytech Competition, student journalism, Student Union",
     ],
   },
@@ -145,22 +145,22 @@ export const siteConfig = {
     degree: "Preparatory Classes for Engineering Studies",
     dateRange: "2022 - 2023",
     achievements: [
-      "Intensive foundation in mathematics, physics, statistics, and engineering sciences",
-      "Completed advanced coursework in computer science and programming",
+      "Intensive foundation in mathematics, physics, statistics, and engineering sciences to prepare for the engineering cycle",
+      "Completed advanced coursework in computer science and programming, building the groundwork for later specialization in Data & AI",
       "Activities: Fablab Manager, academic quiz competitions, athletics",
     ],
   },
   {
-    school: "Lycée Scientifique d’Excellence de Diourbel",
+    school: "Lycée Scientifique d'Excellence de Diourbel",
     degree: "High School Diploma Mathematics & Physics",
     dateRange: "2019 - 2021",
     achievements: [
-      "Selective excellence program focused on advanced mathematics and physics",
+      "Selective national excellence program focused on advanced mathematics and physics for top-performing students",
       "Recipient of the National History Prize at the Concours Général Sénégalais",
       "Activities: Mathematics & Physics Club, academic quiz competitions",
     ],
   },
-],
+  ],
 
   certifications: [
     {
