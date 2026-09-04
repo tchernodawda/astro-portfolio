@@ -135,7 +135,7 @@ export const siteConfig = {
     degree: "Engineering Degree in Computer Science",
     dateRange: "2024 - 2026",
     achievements: [
-      "Comprehensive engineering curriculum specializing in Computer Science and Telecommunications, with a strong emphasis on software engineering, artificial intelligence, and data engineering",
+      "Comprehensive engineering curriculum specializing in Computer Science, with a strong emphasis on software engineering, artificial intelligence, and data engineering",
       "Completed industry internships and hands-on engineering projects in Data & AI at Sonatel/Orange Sénégal, culminating in a final-year Data Lakehouse platform project",
       "Activities: Junior Polytech Competition, student journalism, Student Union",
     ],
@@ -194,13 +194,13 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Outside of technology, you'll often find me reading, watching films, taking photographs, or exploring history and science. I'm driven by curiosity and a passion for learning, always seeking new ideas and perspectives that challenge my thinking and inspire creativity.",
+    intro: "Outside of technology, you'll often find me reading, watching films, taking photographs, or exploring history and science. Driven by curiosity, I enjoy discovering new ideas and perspectives that broaden my understanding, challenge my thinking, and inspire creativity.",
 
     books: [
       {
         title: "L'Étranger",
         author: "Albert Camus",
-        cover: "https://cdn1.booknode.com/book_cover/603/letranger-603252-264-432.webp",
+        cover: "https://upload.wikimedia.org/wikipedia/commons/9/97/L%27%C3%89tranger_-_Albert_Camus.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
         note: "A classic novel about absurdity and alienation.",
       },
       {
