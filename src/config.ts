@@ -11,9 +11,7 @@ export const siteConfig = {
   },
 
   aboutMe: [
-    "Always curious and eager to learn, i'm a Computer Science Engineer with a strong interest in Artificial Intelligence, Natural Language Processing (NLP), and Data Science. I enjoy exploring how intelligent systems can solve real-world problems and continuously strive to deepen my knowledge in these fields.",
-    
-    "I constantly seek to challenge myself through complex technical projects, research-oriented work, and hands-on experimentation. I am driven by a passion for building impactful solutions, embracing new technologies, and continuously expanding my skills through learning and innovation."
+  "Always curious and eager to learn, I’m a Computer Science Engineer with a strong passion for Artificial Intelligence, mathematics, and intelligent systems. My interests span Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research. I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information, and to turn research ideas into practical and scalable solutions. I’m particularly interested in challenging technical and research-oriented projects that bridge the gap between AI research and real-world applications."
   ],
 
   skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "NLP", "Data Engineering", "Cloud Computing", "Research",],
