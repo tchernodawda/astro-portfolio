@@ -229,7 +229,7 @@ export const siteConfig = {
       },
       {
         title: "Les bouts de bois de Dieu",
-        author: "Sembène Ousmane",
+        author: "Ousmane Sembène",
         cover: "https://images.epagine.fr/814/9782266245814_1_75.jpg",
         note: "A powerful novel about solidarity and resistance.",
       },
@@ -249,16 +249,28 @@ export const siteConfig = {
         note: "A bold reflection on identity and dignity.",
       },
       {
-        title: "Soul",
-        director: "Pete Docter, Kemp Powers",
-        poster: "https://www.awn.com/sites/default/files/styles/original/public/image/attached/1050958-soul1-1200.jpg?itok=ibB2Oopa",
-        note: "A beautiful reflection on life's purpose.",
+        title: "City of God",
+        director: "Fernando Meirelles",
+        poster: "https://upload.wikimedia.org/wikipedia/en/thumb/1/10/CidadedeDeus.jpg/250px-CidadedeDeus.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        note: "A gripping tale of crime and survival in the favelas of Rio de Janeiro.",
       },
       {
         title: "Luca",
         director: "Enrico Casarosa",
         poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
         note: "A charming story of friendship and freedom.",
+      },
+      {
+        title: "Le Mandat",
+        director: "Ousmane Sembène",
+        poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
+        note: "A satirical look at bureaucracy and corruption in post-colonial Africa.",
+      },
+      {
+        title: "Inside Out",
+        director: "Pete Docter, Kemp Powers",
+        poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREhw4XEJpuIFAWP0GvixNMzUbMDw0kzMFQi78EsPgxR81BG2AnRF0VMSY&s=10",
+        note: "A creative exploration of emotions and personal growth.",
       },
     ],
 
