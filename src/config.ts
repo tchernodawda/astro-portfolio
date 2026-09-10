@@ -1,12 +1,13 @@
 export const siteConfig = {
   name: "Tcherno",
-  title: "Junior AI & Data Engineer • AI Research Enthusiast",
+  title: "Computer Science Engineer",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
   social: {
     email: "tchernodawda@gmail.com",
     linkedin: "https://linkedin.com/in/tchernodawda",
+    twitter: "https://twitter.com/tchernodawda",
     github: "https://github.com/tchernodawda",
   },
 
@@ -263,7 +264,7 @@ export const siteConfig = {
       {
         title: "Le Mandat",
         director: "Ousmane Sembène",
-        poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
+        poster: "https://www.splendor-films.com/images/stories/flexicontent/l_affiche_le-mandat.jpg",
         note: "A satirical look at bureaucracy and corruption in post-colonial Africa.",
       },
       {
