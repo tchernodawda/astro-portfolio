@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Tcherno",
-  title: "Computer Science Engineer",
+  title: "Computer Science Engineer | Data & AI",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
@@ -12,12 +12,14 @@ export const siteConfig = {
   },
 
   aboutMe: [
-  "Always curious and eager to learn, I’m a Computer Science Engineer with a strong passion for Artificial Intelligence, mathematics, and intelligent systems. My interests span Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research. I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information, and to turn research ideas into practical and scalable solutions. I’m particularly interested in challenging technical and research-oriented projects that bridge the gap between AI research and real-world applications."
+  "Computer Science Engineer with a strong foundation in software engineering, algorithms, distributed systems, databases, and applied mathematics. I focus on Artificial Intelligence and Data, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
+
+  "My interests include Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research, particularly at the intersection of data, intelligence, and intelligent systems.",
+
+  "I enjoy combining theoretical foundations with hands-on experimentation to understand how intelligent systems learn, reason, and process information, while turning research ideas into practical and scalable solutions. I’m particularly interested in challenging technical and research-oriented projects at the intersection of AI research and real-world applications.",
   ],
 
-  skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "NLP", "Data Engineering", "Cloud Computing", "Research",],
-
-  skillsIntro: "My expertise is built through hands-on academic projects, professional internships, and certifications. Every technology presented here has been used in real-world environments, enabling me to design solutions and strengthen my practical knowledge.",
+  skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "NLP", "Generative AI", "RAG", "Data Science", "Research",],
 
   skillCategories: [
     {
