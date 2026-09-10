@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Tcherno",
-  title: "Computer Science Engineer | Data & AI",
+  title: "Engineer | AI & Data Enthusiast",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
@@ -16,7 +16,7 @@ export const siteConfig = {
 
   "My interests include Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research, particularly at the intersection of data, intelligence, and intelligent systems.",
 
-  "I enjoy combining theoretical foundations with hands-on experimentation to understand how intelligent systems learn, reason, and process information, while turning research ideas into practical and scalable solutions. I’m particularly interested in challenging technical and research-oriented projects at the intersection of AI research and real-world applications.",
+  "I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information. I’m particularly interested in challenging technical and research-oriented projects that turn ideas into practical solutions.",
   ],
 
   skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "NLP", "Generative AI", "RAG", "Data Science", "Research",],
