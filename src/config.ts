@@ -7,7 +7,7 @@ export const siteConfig = {
   social: {
     email: "tchernodawda@gmail.com",
     linkedin: "https://linkedin.com/in/tchernodawda",
-    twitter: "https://twitter.com/tchernodawda",
+    x: "https://x.com/tchernodawda",
     github: "https://github.com/tchernodawda",
   },
 
