@@ -36,6 +36,18 @@ const hasOtherThings = siteConfig.otherThings && ((siteConfig.otherThings.books 
         )
       } -->
       {
+        hasExperience && (
+          <li>
+            <a
+              href="#experience"
+              class="text-gray-700 hover:text-black transition-colors font-medium"
+            >
+              experience
+            </a>
+          </li>
+        )
+      }
+      {
         hasProjects && (
           <li>
             <a
@@ -43,18 +55,6 @@ const hasOtherThings = siteConfig.otherThings && ((siteConfig.otherThings.books 
               class="text-gray-700 hover:text-black transition-colors font-medium"
             >
               projects
-            </a>
-          </li>
-        )
-      }
-      {
-        hasExperience && (
-          <li>
-            <a
-              href="#experience"
-              class="text-gray-700 hover:text-black transition-colors font-medium"
-            >
-              xperience
             </a>
           </li>
         )

@@ -1,13 +1,13 @@
 export const siteConfig = {
   name: "Thierno",
-  title: "Computer Science engineer | Data & AI engineering",
+  title: "Data & AI engineer",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
   social: {
     email: "tchernodawda@gmail.com",
     linkedin: "https://linkedin.com/in/tchernodawda",
-    x: "https://x.com/tchernodawda",
+    // x: "https://x.com/tchernodawda",
     github: "https://github.com/tchernodawda",
   },
 
@@ -155,8 +155,8 @@ export const siteConfig = {
   },
   {
     school: "Lycée Scientifique d'Excellence de Diourbel",
-    degree: "High School Diploma Mathematics & Physics",
-    dateRange: "2019 - 2021",
+    degree: "High School Diploma in Science",
+    dateRange: "2018 - 2021",
     achievements: [
       "Selective national excellence program focused on advanced mathematics and physics for top-performing students",
       "Recipient of the National History Prize at the Concours Général Sénégalais",
