@@ -14,12 +14,12 @@ export const siteConfig = {
   aboutMe: [
   "Computer Science Engineer with a strong foundation in software engineering, algorithms, distributed systems, databases, and applied mathematics. I focus on Artificial Intelligence and Data, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
 
-  "My interests include Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research, particularly at the intersection of data, intelligence, and intelligent systems.",
+  // "My interests include Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research, particularly at the intersection of data, intelligence, and intelligent systems.",
 
   "I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information. I’m particularly interested in challenging technical and research-oriented projects that turn ideas into practical solutions.",
   ],
 
-  skills: ["Programming", "Mathematics", "Machine Learning", "Deep Learning", "NLP", "Generative AI", "RAG", "Data Science", "Research",],
+  skills: ["Programming", "Mathematics", "Data Science", "Artificial Intelligence", "Machine Learning", "Research",],
 
   skillCategories: [
     {
@@ -99,35 +99,33 @@ export const siteConfig = {
 
   experience: [
     {
-    company: "Sonatel ~ Orange",
+    company: "Orange",
     title: "Junior Data & AI Engineer",
-    dateRange: "01/2026 - 06/2026",
+    dateRange: "Jan. 2026 - Jun. 2026",
     bullets: [
-      "Designed and implemented an end-to-end Data Lakehouse architecture built on a Medallion pattern (Bronze/Silver/Gold), integrating scalable object storage, distributed query engines, streaming ingestion, semantic transformations, and workflow orchestration to replace a legacy Cloudera-based infrastructure.",
-      "Built an open-source data platform based on MinIO, Trino, Apache Iceberg, dbt, Apache Airflow, Kafka, and Flink, spanning 18 containerized services and covering ingestion, storage, transformation, and observability layers.",
-      "Integrated an agentic AI layer using LangGraph to enable adaptive pipeline monitoring, autonomous orchestration, and intelligent decision-making across the data platform.",
+      "Designed and implemented an end-to-end Data Lakehouse architecture built on a Medallion pattern, integrating scalable object storage, distributed query engines, streaming ingestion, semantic transformations, and workflow orchestration.",
+      "Built an open-source data platform based on MinIO, Trino, Iceberg, dbt, Airflow, Kafka, and Flink, covering ingestion, storage, transformation, and observability layers.",
       "Developed a custom multi-agent orchestration framework, based on a four-agent ReAct paradigm, for pipeline supervision, anomaly detection, and autonomous workflow optimization.",
     ],
     },
     {
-      company: "Sonatel ~ Orange",
+      company: "Orange",
       title: "AI Engineering Intern",
-      dateRange: "07/2025 - 12/2025",
+      dateRange: "Jul. 2025 - Dec. 2025",
       bullets: [
-        "Designed and implemented a Retrieval-Augmented Generation (RAG) engine for semantic search within the MAXIN mobile application, enabling natural-language querying over enterprise content.",
+        "Designed and deployed a Retrieval-Augmented Generation (RAG) engine for semantic search enabling natural-language querying over enterprise content.",
         "Developed an end-to-end document ingestion and indexing pipeline covering parsing, chunking, embedding, vector storage, retrieval, and automated evaluation.",
         "Improved retrieval performance through optimized chunking strategies, hybrid retrieval techniques, and systematic LLM-based evaluation of answer relevance and faithfulness.",
       ],
     },
     {
-      company: "Sonatel ~ Orange",
-      title: "Data Engineering Intern",
-      dateRange: "07/2024 - 11/2024",
+      company: "Orange",
+      title: "Software Engineering Intern",
+      dateRange: "Sep. 2024 - Dec. 2024",
       bullets: [
         "Designed and developed a data lineage web application for visualizing database dependencies and metadata across enterprise systems.",
         "Modeled enterprise data relationships as a property graph in Neo4j, strengthening data traceability and governance capabilities.",
         "Implemented Django backend services and Cypher graph queries to track data flows and transformations across systems.",
-        "Built an interactive interface for exploring lineage graphs and navigating data dependencies visually.",
       ],
     },
   ],
@@ -136,27 +134,19 @@ export const siteConfig = {
   {
     school: "École Polytechnique de Thiès (EPT)",
     degree: "Engineering Degree in Computer Science",
-    dateRange: "2024 - 2026",
+    dateRange: "Jan. 2022 - Jun. 2026",
     achievements: [
+      "Intensive foundation in mathematics, probability, statistics, and engineering sciences to prepare for the engineering cycle",
       "Comprehensive engineering curriculum specializing in Computer Science, with a strong emphasis on software engineering, artificial intelligence, and data engineering",
-      "Completed industry internships and hands-on engineering projects in Data & AI at Sonatel/Orange Sénégal, culminating in a final-year Data Lakehouse platform project",
-      "Activities: Junior Polytech Competition, student journalism, Student Union",
-    ],
-  },
-  {
-    school: "École Polytechnique de Thiès (EPT)",
-    degree: "Preparatory Classes for Engineering Studies",
-    dateRange: "2022 - 2023",
-    achievements: [
-      "Intensive foundation in mathematics, physics, statistics, and engineering sciences to prepare for the engineering cycle",
       "Completed advanced coursework in computer science and programming, building the groundwork for later specialization in Data & AI",
-      "Activities: Fablab Manager, academic quiz competitions, athletics",
+      "Activities: Junior Polytech Competition, student journalism, Fablab Manager, academic quiz competitions, athletics",
     ],
   },
+
   {
     school: "Lycée Scientifique d'Excellence de Diourbel",
     degree: "High School Diploma in Science",
-    dateRange: "2018 - 2021",
+    dateRange: "Oct. 2018 - Jul. 2021",
     achievements: [
       "Selective national excellence program focused on advanced mathematics and physics for top-performing students",
       "Recipient of the National History Prize at the Concours Général Sénégalais",
@@ -172,27 +162,6 @@ export const siteConfig = {
       date: "Jul 2025",
       link: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=023E3EE68B468B87CCA83772020C229C400B9042D2B4070D2073DADA9243FB2E",
       skills: ["AI Foundations", "Oracle Cloud", "Machine Learning", "Data Science"],
-    },
-    {
-      name: "Information Representation and Data Organization",
-      issuer: "Huawei",
-      date: "Feb 2025",
-      link: "https://www.credly.com/badges/a4e6f10f-de13-4d7f-94e6-2e1d30f519c7/public_url",
-      skills: ["Data Modeling", "Data Compression", "Data Structures", "Huawei ICT Academy"],
-    },
-    {
-      name: "Overview of AI",
-      issuer: "Huawei",
-      date: "Feb 2025",
-      link: "https://www.credly.com/badges/ef802982-f231-465f-a45a-09227ff87208/public_url",
-      skills: ["Search Algorithms", "Information Retrieval", "AI Search", "Huawei ICT Academy"],
-    },
-    {
-      name: "Search and AI",
-      issuer: "Huawei",
-      date: "Feb 2025",
-      link: "https://www.credly.com/badges/b19d12f7-70bf-4bb3-9e5d-fe63df620f88/public_url",
-      skills: ["Search Algorithms", "Information Retrieval", "AI Search", "Huawei ICT Academy"],
     },
 ],
 
