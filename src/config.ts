@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Thierno",
+  name: "Thierno Daouda",
   title: "Data & AI engineer",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
@@ -63,7 +63,7 @@ export const siteConfig = {
     {
       name: "Ilam: AI-Augmented Data Lakehouse Platform",
       description:
-        "Open source Data Lakehouse platform built at Sonatel to replace a Cloudera-based infrastructure, unifying high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration through a Medallion architecture, a LangGraph-powered multi-agent layer, and a full-stack observability-driven portal",
+        "Open source Data Lakehouse platform built at Orange, unifying high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration through a Medallion architecture, a LangGraph-powered multi-agent layer, and a full-stack observability-driven portal",
       link: "https://github.com/tchernodawda/ilam.git",
       skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
     },
@@ -137,7 +137,6 @@ export const siteConfig = {
     dateRange: "Jan. 2022 - Jun. 2026",
     achievements: [
       "Intensive foundation in mathematics, probability, statistics, and engineering sciences to prepare for the engineering cycle",
-      "Comprehensive engineering curriculum specializing in Computer Science, with a strong emphasis on software engineering, artificial intelligence, and data engineering",
       "Completed advanced coursework in computer science and programming, building the groundwork for later specialization in Data & AI",
       "Activities: Junior Polytech Competition, student journalism, Fablab Manager, academic quiz competitions, athletics",
     ],
@@ -166,7 +165,7 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Outside of technology, you'll often find me reading, watching films, taking photographs, or exploring history and science. Driven by curiosity, I enjoy discovering new ideas and perspectives that broaden my understanding, challenge my thinking, and inspire creativity.",
+    intro: "Outside of coding, I enjoy reading, watching films, photography, and learning about history and science. I’m naturally curious and always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
 
     books: [
       {
