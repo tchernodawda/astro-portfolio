@@ -163,7 +163,7 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Outside of coding, I enjoy reading, watching films, photography, and learning about history & science. I’m naturally curious and always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
+    intro: "Outside of coding, I enjoy reading, watching films, photography, and learning about history & science. I always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
 
     books: [
       {
@@ -179,16 +179,16 @@ export const siteConfig = {
         note: "A powerful lesson on group influence.",
       },
       {
-        title: "La vie devant soi",
-        author: "Romain Gary",
-        cover: "https://m.media-amazon.com/images/I/81ZcBwoEwoL.jpg",
-        note: "A moving story of love, identity, and belonging.",
-      },
-      {
         title: "La guérison des âmes",
         author: "Ibn Jawzi",
         cover: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaCa3cAxzx90cPkr-oGSJz1hBLke1MdwG2NHCYuvI2uAL5Y-hF",
         note: "A guide to spiritual growth and self-reflection.",
+      },
+      {
+        title: "La vie devant soi",
+        author: "Romain Gary",
+        cover: "https://m.media-amazon.com/images/I/81ZcBwoEwoL.jpg",
+        note: "A moving story of love, identity, and belonging.",
       },
       {
         title: "Amkoullel, l'enfant peul",
@@ -218,16 +218,16 @@ export const siteConfig = {
         note: "A bold reflection on identity and dignity.",
       },
       {
-        title: "City of God",
-        director: "Fernando Meirelles",
-        poster: "https://upload.wikimedia.org/wikipedia/en/thumb/1/10/CidadedeDeus.jpg/250px-CidadedeDeus.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-        note: "A gripping tale of crime and survival in the favelas of Rio de Janeiro.",
-      },
-      {
         title: "Luca",
         director: "Enrico Casarosa",
         poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
         note: "A charming story of friendship and freedom.",
+      },
+      {
+        title: "City of God",
+        director: "Fernando Meirelles",
+        poster: "https://upload.wikimedia.org/wikipedia/en/thumb/1/10/CidadedeDeus.jpg/250px-CidadedeDeus.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+        note: "A gripping tale of crime and survival in the favelas of Rio de Janeiro.",
       },
       {
         title: "Le Mandat",
@@ -299,15 +299,6 @@ export const siteConfig = {
         src: "https://i.pinimg.com/736x/d4/06/82/d40682953c7fb271db4feba97fd2ee9e.jpg",
         caption: "island of Ndar",
       },
-      {
-        src: "https://i.pinimg.com/736x/04/cf/4c/04cf4c36918660eb795e44113d05dba9.jpg",
-        caption: "Bene tally, grand Dakar",
-      },
-      {
-        src: "https://i.pinimg.com/736x/2d/fa/77/2dfa771bb04a1a8f2b947c7a4ce46f56.jpg",
-        caption: "ucad, western corniche",
-      },
-      
     ],
   },
 };
