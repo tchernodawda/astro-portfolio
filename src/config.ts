@@ -14,12 +14,10 @@ export const siteConfig = {
   aboutMe: [
   "Computer Science Engineer with a strong foundation in software engineering, algorithms, distributed systems, databases, and applied mathematics. I focus on Artificial Intelligence and Data, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
 
-  // "My interests include Machine Learning, Deep Learning, Generative AI, Natural Language Processing, Retrieval-Augmented Generation (RAG), and AI research, particularly at the intersection of data, intelligence, and intelligent systems.",
-
   "I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information. I’m particularly interested in challenging technical and research-oriented projects that turn ideas into practical solutions.",
   ],
 
-  skills: ["Programming", "Mathematics", "Data Science", "Artificial Intelligence", "Machine Learning", "Research",],
+  skills: ["Programming", "Mathematics", "Data Science", "Machine Learning", "Artificial Intelligence", "Research",],
 
   skillCategories: [
     {
@@ -165,7 +163,7 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Outside of coding, I enjoy reading, watching films, photography, and learning about history and science. I’m naturally curious and always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
+    intro: "Outside of coding, I enjoy reading, watching films, photography, and learning about history & science. I’m naturally curious and always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
 
     books: [
       {
