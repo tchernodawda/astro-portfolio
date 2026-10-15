@@ -61,19 +61,19 @@ export const siteConfig = {
     {
       name: "Ilam: AI-Augmented Data Lakehouse Platform",
       description:
-        "Open source Data Lakehouse platform built at Orange, unifying high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration through a Medallion architecture, a LangGraph-powered multi-agent layer, and a full-stack observability-driven portal",
+        "Open source Data Lakehouse platform unifying high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration through a Medallion architecture, a LangGraph-powered multi-agent layer, and a full-stack observability-driven portal",
       link: "https://github.com/tchernodawda/ilam.git",
-      skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Ranger", "Keycloak", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
+      skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Great Expectations", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
     },
    {
       name: "Séet: Semantic Enterprise Search Engine",
       description:
-        "Multimodal Retrieval-Augmented Generation (RAG) system for complex financial report analysis and question answering, combining dense semantic retrieval with vision-language understanding to extract insights from text, tables, and charts embedded in enterprise documents, indexed through ChromaDB and OpenSearch and evaluated end-to-end with the RAGAS framework",
+        "Multimodal RAG system for complex financial report analysis and question answering, combining dense semantic retrieval with vision-language understanding to extract insights from text, tables, and charts embedded in enterprise documents, indexed through ChromaDB and OpenSearch and evaluated end-to-end with the RAGAS framework",
       link: "https://github.com/tchernodawda/seet.git",
       skills: ["Docker", "Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-    name: "Graphlens: Data Lineage Visualization Platform",
+    name: "Graphlens: Data Lineage Visualization Application",
     description:
       "Web application for managing and visualizing data table metadata and lineage relationships, modeling entities and dependencies as a property graph in Neo4j and traversing them with Cypher queries to surface upstream and downstream impact across complex data pipelines through an interactive Django-based interface",
     link: "https://github.com/tchernodawda/graphlens.git",
@@ -84,12 +84,12 @@ export const siteConfig = {
     description:
       "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016), extracting hierarchical content and style representations from a pretrained VGG19 network, computing style loss via Gram matrices, and iteratively optimizing the generated image with L-BFGS, wrapped in a Streamlit interface for interactive experimentation",
     link: "https://github.com/tchernodawda/artify.git",
-    skills: ["Docker", "PyTorch", "Neural Networks", "VGG19", "Gram Matrix", "L-BFGS", "Streamlit"],
+    skills: ["Docker", "PyTorch", "VGG19", "Gram Matrix", "L-BFGS", "Streamlit"],
     },
     {
     name: "Tontuma: Visual Question Answering Platform",
     description:
-      "Streamlit Visual Question Answering (VQA) app powered by the Visual-and-Language Transformer (ViLT), jointly encoding image patches and natural language questions through a unified transformer architecture to deliver instant answers grounded in visual content, with no separate object-detection pipeline required",
+      "Streamlit VQA app powered by the Visual-and-Language Transformer (ViLT), jointly encoding image patches and natural language questions through a unified transformer architecture to deliver instant answers grounded in visual content, with no separate object-detection pipeline required",
     link: "https://github.com/tchernodawda/tontuma.git",
     skills: ["Python", "ViLT", "Streamlit", "VQA"],
     },
