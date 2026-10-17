@@ -1,6 +1,6 @@
 export const siteConfig = {
   name: "Thierno Daouda",
-  title: "Data & AI engineer",
+  title: "Data & AI Engineer",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
 
@@ -12,12 +12,12 @@ export const siteConfig = {
   },
 
   aboutMe: [
-  "Computer Science Engineer with a strong foundation in software engineering, algorithms, distributed systems, databases, and applied mathematics. I focus on Artificial Intelligence and Data, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
+  "Computer Science Engineer with a strong foundation in algorithms, distributed systems, and applied mathematics. I focus on Artificial Intelligence and Data Engineering, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
 
   "I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information. I’m particularly interested in challenging technical and research-oriented projects that turn ideas into practical solutions.",
   ],
 
-  skills: ["Programming", "Mathematics", "Data Science", "Machine Learning", "Artificial Intelligence", "Research",],
+  skills: ["Programming", "Mathematics", "Data Science", "Data Engineering", "Machine Learning", "Artificial Intelligence", "Research",],
 
   skillCategories: [
     {
@@ -68,14 +68,14 @@ export const siteConfig = {
    {
       name: "Séet: Semantic Enterprise Search Engine",
       description:
-        "Multimodal RAG system for complex financial report analysis and question answering, combining dense semantic retrieval with vision-language understanding to extract insights from text, tables, and charts embedded in enterprise documents, indexed through ChromaDB and OpenSearch and evaluated end-to-end with the RAGAS framework",
+        "Multimodal RAG system for complex financial report analysis and question answering, combining dense semantic retrieval with vision-language understanding to extract insights from text, tables, and charts embedded in enterprise documents, indexed through ChromaDB and OpenSearch and evaluated with RAGAS",
       link: "https://github.com/tchernodawda/seet.git",
       skills: ["Docker", "Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-    name: "Graphlens: Data Lineage Visualization Application",
+    name: "Graphlens: Data Lineage Visualization App",
     description:
-      "Web application for managing and visualizing data table metadata and lineage relationships, modeling entities and dependencies as a property graph in Neo4j and traversing them with Cypher queries to surface upstream and downstream impact across complex data pipelines through an interactive Django-based interface",
+      "Django Web application for managing and visualizing data, table metadata and lineage relationships, modeling entities and dependencies as a property graph in Neo4j and traversing them with Cypher queries to surface upstream and downstream impact across complex data pipelines",
     link: "https://github.com/tchernodawda/graphlens.git",
     skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
     },
@@ -89,7 +89,7 @@ export const siteConfig = {
     {
     name: "Tontuma: Visual Question Answering Platform",
     description:
-      "Streamlit VQA app powered by the Visual-and-Language Transformer (ViLT), jointly encoding image patches and natural language questions through a unified transformer architecture to deliver instant answers grounded in visual content, with no separate object-detection pipeline required",
+      "VQA app powered by the Visual-and-Language Transformer (ViLT), jointly encoding image patches and natural language questions through a unified transformer architecture to deliver instant answers grounded in visual content, with no separate object-detection pipeline required",
     link: "https://github.com/tchernodawda/tontuma.git",
     skills: ["Python", "ViLT", "Streamlit", "VQA"],
     },
@@ -130,7 +130,7 @@ export const siteConfig = {
 
  education: [
   {
-    school: "École Polytechnique de Thiès (EPT)",
+    school: "École Polytechnique de Thiès",
     degree: "Engineering Degree in Computer Science",
     dateRange: "Jan. 2022 - Jun. 2026",
     achievements: [
@@ -142,7 +142,7 @@ export const siteConfig = {
 
   {
     school: "Lycée Scientifique d'Excellence de Diourbel",
-    degree: "High School Diploma in Science",
+    degree: "High School Diploma",
     dateRange: "Oct. 2018 - Jul. 2021",
     achievements: [
       "Selective national excellence program focused on advanced mathematics and physics for top-performing students",
@@ -163,7 +163,7 @@ export const siteConfig = {
 ],
 
   otherThings: {
-    intro: "Outside of coding, I enjoy reading, watching films, photography, and learning about history & science. I always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
+    intro: "Outside of coding, I enjoy reading, watching films, and learning about history & science. I always enjoy discovering new ideas, exploring different perspectives, and learning things that challenge the way I think.",
 
     books: [
       {
