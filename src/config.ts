@@ -80,10 +80,10 @@ export const siteConfig = {
     skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
     },
     {
-    name: "SmarQuery: Voice-Enabled AI Assistant",
+    name: "SmartQuery: Voice-Enabled AI Assistant",
     description:
       "A desktop AI assistant that combines voice recognition, Google PaLM-powered conversational AI, and text-to-speech to deliver interactive, voice-enabled conversations with structured Markdown responses",
-    link: "https://github.com/tchernodawda/smarquery.git",
+    link: "https://github.com/tchernodawda/smartquery.git",
     skills: ["Tkinter", "Google PaLM API", "SpeechRecognition", "pyttsx3", "markdown2", "tkhtmlview", "BeautifulSoup4", "Multithreading"],
     },
     {
