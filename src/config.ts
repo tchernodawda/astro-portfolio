@@ -80,6 +80,13 @@ export const siteConfig = {
     skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
     },
     {
+    name: "SmarQuery: Voice-Enabled AI Assistant",
+    description:
+      "A desktop AI assistant that combines voice recognition, Google PaLM-powered conversational AI, and text-to-speech to deliver interactive, voice-enabled conversations with structured Markdown responses",
+    link: "https://github.com/tchernodawda/smarquery.git",
+    skills: ["Tkinter", "Google PaLM API", "SpeechRecognition", "pyttsx3", "markdown2", "tkhtmlview", "BeautifulSoup4", "Multithreading"],
+    },
+    {
     name: "Artify: Neural Style Transfer Implementation",
     description:
       "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016), extracting hierarchical content and style representations from a pretrained VGG19 network, computing style loss via Gram matrices, and iteratively optimizing the generated image with L-BFGS, wrapped in a Streamlit interface for interactive experimentation",
