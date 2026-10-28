@@ -1,5 +1,5 @@
 export const siteConfig = {
-  name: "Thierno Daouda",
+  name: "Tcherno",
   title: "Data & AI Engineer",
   description: "Portfolio of Thierno Daouda LY",
   accentColor: "#1d4ed8",
