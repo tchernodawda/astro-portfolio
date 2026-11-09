@@ -12,12 +12,12 @@ export const siteConfig = {
   },
 
   aboutMe: [
-  "Computer Science Engineer with a strong foundation in algorithms, distributed systems, and applied mathematics. I focus on Artificial Intelligence and Data Engineering, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
+  "Computer Science Engineer focused on Artificial Intelligence and Data Engineering, with hands-on experience building scalable systems, modern data platforms, and AI-driven applications.",
 
   "I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information. I’m particularly interested in challenging technical and research-oriented projects that turn ideas into practical solutions.",
   ],
 
-  skills: ["Programming", "Mathematics", "Data Science", "Data Engineering", "Machine Learning", "Artificial Intelligence", "Research",],
+  skills: ["Data Science", "Data Engineering", "Machine Learning", "Artificial Intelligence", "Research",],
 
   skillCategories: [
     {
