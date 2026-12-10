@@ -47,9 +47,9 @@ if (!other) return;
                     <p class="font-bold text-gray-900 text-sm leading-snug other-book-title">
                       {book.title}
                     </p>
-                    {/* <p class="text-xs text-gray-850 mt-1 other-text-muted">
+                    <p class="text-xs text-gray-850 mt-1 other-text-muted">
                      by {book.author}
-                    </p> */}
+                    </p>
                     {book.note && (
                       <p class="text-xs text-gray-850 mt-1 other-text-muted">{book.note}</p>
                     )}
@@ -127,7 +127,7 @@ if (!other) return;
         )}
 
         <!-- Photos -->
-        <!-- {other.photos && other.photos.length > 0 && (
+        {other.photos && other.photos.length > 0 && (
           <div>
             <h3 class="text-lg font-semibold text-gray-900 mb-3 other-subtitle">Through my lens:</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -147,7 +147,7 @@ if (!other) return;
               ))}
             </div>
           </div>
-        )}  -->
+        )} 
 
       </div>
     </div>

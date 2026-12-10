@@ -1,4 +1,4 @@
-# Portfolio 
+# Astro Portfolio 
 
 A modern, minimalist portfolio template built with Astro and Tailwind CSS. 
 
@@ -112,7 +112,7 @@ The template uses [Tabler Icons](https://tabler.io/icons) for all icons. If you 
 ## Project Structure
 
 ```
-devportfolio/
+astro-portfolio/
 ├── public/
 │   └── favicon.svg          # Site favicon
 ├── src/
@@ -143,8 +143,8 @@ devportfolio/
 If you'd like to run it locally:
 
 ```
-git clone https://github.com/thiernodaoudaly/devportfolio.git
-cd devportfolio
+git clone https://github.com/tchernodawda/astro-portfolio.git
+cd astro-portfolio
 npm install
 ```
 
@@ -169,6 +169,12 @@ Want to deploy somewhere else? Find more guides [here](https://docs.astro.build/
 ## Changelog
 
 To view the changelog, see CHANGELOG.md.
+
+## Acknowledgements
+
+This project is based on the original [devportfolio](https://github.com/RyanFitzgerald/devportfolio) created by [Ryan Fitzgerald](https://github.com/RyanFitzgerald).
+
+The original project served as the foundation for this customized version, which includes modifications and additional features.
 
 ## License
 

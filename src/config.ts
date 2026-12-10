@@ -1,14 +1,14 @@
 export const siteConfig = {
-  name: "Tcherno",
+  name: "Prénom Nom",
   title: "Computer Science Engineer • Data & AI",
-  description: "Portfolio of Thierno Daouda LY",
+  description: "Portfolio of Prénom Nom",
   accentColor: "#1d4ed8",
 
   social: {
-    email: "tchernodawda@gmail.com",
-    linkedin: "https://linkedin.com/in/tchernodawda",
-    // x: "https://x.com/tchernodawda",
-    github: "https://github.com/tchernodawda",
+    email: "email@example.com",
+    linkedin: "https://linkedin.com/in/username",
+    // x: "https://x.com/username",
+    github: "https://github.com/username",
   },
 
   aboutMe: [
@@ -16,6 +16,8 @@ export const siteConfig = {
 
   "I enjoy combining theoretical foundations with hands-on experimentation to understand how modern AI systems learn, reason, and process information. I’m particularly interested in challenging technical and research-oriented projects that turn ideas into practical solutions.",
   ],
+
+  skillsIntro: "Here are some of the technologies and tools I've worked with:",
 
   skills: ["Data Science", "Data Engineering", "Machine Learning", "Artificial Intelligence", "Research",],
 
@@ -59,54 +61,54 @@ export const siteConfig = {
   
   projects: [
     {
-      name: "Ilam: AI-Augmented Data Lakehouse Platform",
+      name: "Project One: AI-Augmented Data Lakehouse Platform",
       description:
         "Open source Data Lakehouse platform unifying high-performance storage, real-time stream processing, semantic transformation, and intelligent orchestration through a Medallion architecture, a LangGraph-powered multi-agent layer, and a full-stack observability-driven portal",
-      link: "https://github.com/tchernodawda/ilam.git",
+      link: "https://github.com/username/project-one.git",
       skills: ["Docker", "Kubernetes", "MinIO", "Trino", "dbt", "Iceberg", "Airflow", "Flink", "Kafka", "Great Expectations", "Prometheus", "Grafana", "LangGraph", "FastAPI", "React"],
     },
    {
-      name: "Séet: Semantic Enterprise Search Engine",
+      name: "Project Two: Semantic Enterprise Search Engine",
       description:
         "Multimodal RAG system for complex financial report analysis and question answering, combining dense semantic retrieval with vision-language understanding to extract insights from text, tables, and charts embedded in enterprise documents, indexed through ChromaDB and OpenSearch and evaluated with RAGAS",
-      link: "https://github.com/tchernodawda/seet.git",
+      link: "https://github.com/username/project-two.git",
       skills: ["Docker", "Python", "LLMs", "ChromaDB", "Claude Vision", "BGE-M3", "OpenSearch", "RAGAS"],
     },
     {
-    name: "Graphlens: Data Lineage Visualization App",
+    name: "Project Three: Data Lineage Visualization App",
     description:
       "Django Web application for managing and visualizing data, table metadata and lineage relationships, modeling entities and dependencies as a property graph in Neo4j and traversing them with Cypher queries to surface upstream and downstream impact across complex data pipelines",
-    link: "https://github.com/tchernodawda/graphlens.git",
+    link: "https://github.com/username/project-three.git",
     skills: ["Django", "Neo4j", "Neomodel", "Cypher"],
     },
     {
-    name: "SmartQuery: Voice-Enabled AI Assistant",
+    name: "Project Four: Voice-Enabled AI Assistant",
     description:
       "A desktop AI assistant that combines voice recognition, Google PaLM-powered conversational AI, and text-to-speech to deliver interactive, voice-enabled conversations with structured Markdown responses",
-    link: "https://github.com/tchernodawda/smartquery.git",
+    link: "https://github.com/username/project-four.git",
     skills: ["Tkinter", "Google PaLM API", "SpeechRecognition", "pyttsx3", "markdown2", "tkhtmlview", "BeautifulSoup4", "Multithreading"],
     },
     {
-    name: "Artify: Neural Style Transfer Implementation",
+    name: "Project Five: Neural Style Transfer Implementation",
     description:
       "PyTorch implementation of Neural Style Transfer (Gatys et al. 2016), extracting hierarchical content and style representations from a pretrained VGG19 network, computing style loss via Gram matrices, and iteratively optimizing the generated image with L-BFGS, wrapped in a Streamlit interface for interactive experimentation",
-    link: "https://github.com/tchernodawda/artify.git",
+    link: "https://github.com/username/project-five.git",
     skills: ["Docker", "PyTorch", "VGG19", "Gram Matrix", "L-BFGS", "Streamlit"],
     },
     {
-    name: "Tontuma: Visual Question Answering Platform",
+    name: "Project Six: Visual Question Answering Platform",
     description:
       "VQA app powered by the Visual-and-Language Transformer (ViLT), jointly encoding image patches and natural language questions through a unified transformer architecture to deliver instant answers grounded in visual content, with no separate object-detection pipeline required",
-    link: "https://github.com/tchernodawda/tontuma.git",
+    link: "https://github.com/username/project-six.git",
     skills: ["Python", "ViLT", "Streamlit", "VQA"],
     },
   ],
 
   experience: [
     {
-    company: "Orange",
+    company: "Company Name",
     title: "Junior Data & AI Engineer",
-    dateRange: "Jan. 2026 - Jun. 2026",
+    dateRange: "Month YYYY - Month YYYY",
     bullets: [
       "Designed and implemented an end-to-end Data Lakehouse architecture built on a Medallion pattern, integrating scalable object storage, distributed query engines, streaming ingestion, semantic transformations, and workflow orchestration.",
       "Built an open-source data platform based on MinIO, Trino, Iceberg, dbt, Airflow, Kafka, and Flink, covering ingestion, storage, transformation, and observability layers.",
@@ -114,9 +116,9 @@ export const siteConfig = {
     ],
     },
     {
-      company: "Orange",
+      company: "Company Name",
       title: "AI Engineering Intern",
-      dateRange: "Jul. 2025 - Dec. 2025",
+      dateRange: "Month YYYY - Month YYYY",
       bullets: [
         "Designed and deployed a Retrieval-Augmented Generation (RAG) engine for semantic search enabling natural-language querying over enterprise content.",
         "Developed an end-to-end document ingestion and indexing pipeline covering parsing, chunking, embedding, vector storage, retrieval, and automated evaluation.",
@@ -124,9 +126,9 @@ export const siteConfig = {
       ],
     },
     {
-      company: "Orange",
+      company: "Company Name",
       title: "Software Engineering Intern",
-      dateRange: "Sep. 2024 - Dec. 2024",
+      dateRange: "Month YYYY - Month YYYY",
       bullets: [
         "Designed and developed a data lineage web application for visualizing database dependencies and metadata across enterprise systems.",
         "Modeled enterprise data relationships as a property graph in Neo4j, strengthening data traceability and governance capabilities.",
@@ -137,35 +139,35 @@ export const siteConfig = {
 
  education: [
   {
-    school: "École Polytechnique de Thiès",
+    school: "University Name",
     degree: "Engineering Degree in Computer Science",
-    dateRange: "Jan. 2022 - Jun. 2026",
+    dateRange: "YYYY - YYYY",
     achievements: [
       "Intensive foundation in mathematics, probability, statistics, and engineering sciences to prepare for the engineering cycle",
       "Completed advanced coursework in computer science and programming, building the groundwork for later specialization in Data & AI",
-      "Activities: Junior Polytech Competition, student journalism, Fablab Manager, academic quiz competitions, athletics",
+      "Activities: Activity 1, Activity 2, Activity 3",
     ],
   },
 
   {
-    school: "Lycée Scientifique d'Excellence de Diourbel",
+    school: "High School Name",
     degree: "High School Diploma",
-    dateRange: "Oct. 2018 - Jul. 2021",
+    dateRange: "YYYY - YYYY",
     achievements: [
       "Selective national excellence program focused on advanced mathematics and physics for top-performing students",
-      "Recipient of the National History Prize at the Concours Général Sénégalais",
-      "Activities: Mathematics & Physics Club, academic quiz competitions",
+      "Academic prize or distinction",
+      "Activities: Activity 1, Activity 2",
     ],
   },
   ],
 
   certifications: [
     {
-      name: "Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate",
-      issuer: "Oracle",
-      date: "Jul 2025",
-      link: "https://catalog-education.oracle.com/pls/certview/sharebadge?id=023E3EE68B468B87CCA83772020C229C400B9042D2B4070D2073DADA9243FB2E",
-      skills: ["AI Foundations", "Oracle Cloud", "Machine Learning", "Data Science"],
+      name: "Certification Name",
+      issuer: "Issuer",
+      date: "Month YYYY",
+      link: "https://example.com/certification-badge",
+      skills: ["Skill 1", "Skill 2", "Skill 3", "Skill 4"],
     },
 ],
 
@@ -174,137 +176,101 @@ export const siteConfig = {
 
     books: [
       {
-        title: "L'Étranger",
-        author: "Albert Camus",
-        cover: "https://upload.wikimedia.org/wikipedia/commons/9/97/L%27%C3%89tranger_-_Albert_Camus.jpg?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
-        note: "A classic novel about absurdity and alienation.",
+        title: "Book Title 1",
+        author: "Author Name",
+        cover: "https://example.com/cover1.jpg",
+        note: "Short note about the book.",
       },
       {
-        title: "La vague",
-        author: "Todd Strasser",
-        cover: "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTNqULV1IBUSWU6e0wIY3GDrc8z_nFct8wMsQmihuUUaeO_b-7H",
-        note: "A powerful lesson on group influence.",
+        title: "Book Title 2",
+        author: "Author Name",
+        cover: "https://example.com/cover2.jpg",
+        note: "Short note about the book.",
       },
       {
-        title: "La guérison des âmes",
-        author: "Ibn Jawzi",
-        cover: "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQaCa3cAxzx90cPkr-oGSJz1hBLke1MdwG2NHCYuvI2uAL5Y-hF",
-        note: "A guide to spiritual growth and self-reflection.",
+        title: "Book Title 3",
+        author: "Author Name",
+        cover: "https://example.com/cover3.jpg",
+        note: "Short note about the book.",
       },
       {
-        title: "La vie devant soi",
-        author: "Romain Gary",
-        cover: "https://m.media-amazon.com/images/I/81ZcBwoEwoL.jpg",
-        note: "A moving story of love, identity, and belonging.",
-      },
-      {
-        title: "Amkoullel, l'enfant peul",
-        author: "Amadou Hampâté Bâ",
-        cover: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdcnEtOaqjpvuABF5p3F8pD6zujZqOkdUFmNqX6Ml0NK4uK_7XJL5QIFg&s=10",
-        note: "A gripping tale of childhood and cultural identity.",
-      },
-      {
-        title: "Les bouts de bois de Dieu",
-        author: "Ousmane Sembène",
-        cover: "https://images.epagine.fr/814/9782266245814_1_75.jpg",
-        note: "A powerful novel about solidarity and resistance.",
+        title: "Book Title 4",
+        author: "Author Name",
+        cover: "https://example.com/cover4.jpg",
+        note: "Short note about the book.",
       },
     ],
 
     movies: [
       {
-        title: "Interstellar",
-        director: "Christopher Nolan",
-        poster: "https://m.media-amazon.com/images/M/MV5BYzdjMDAxZGItMjI2My00ODA1LTlkNzItOWFjMDU5ZDJlYWY3XkEyXkFqcGc@._V1_.jpg",
-        note: "A stunning journey through space and time.",
+        title: "Movie Title 1",
+        director: "Director Name",
+        poster: "https://example.com/poster1.jpg",
+        note: "Short note about the movie.",
       },
       {
-        title: "Guelwaar",
-        director: "Ousmane Sembène",
-        poster: "https://m.media-amazon.com/images/M/MV5BNDFlMzQwNzItZjM3Ni00NmZkLTliZTQtNjVhYzBiMTIwZjllXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
-        note: "A bold reflection on identity and dignity.",
+        title: "Movie Title 2",
+        director: "Director Name",
+        poster: "https://example.com/poster2.jpg",
+        note: "Short note about the movie.",
       },
       {
-        title: "Luca",
-        director: "Enrico Casarosa",
-        poster: "https://fr.web.img6.acsta.net/r_1280_720/pictures/21/06/03/10/09/5008452.jpg",
-        note: "A charming story of friendship and freedom.",
+        title: "Movie Title 3",
+        director: "Director Name",
+        poster: "https://example.com/poster3.jpg",
+        note: "Short note about the movie.",
       },
       {
-        title: "City of God",
-        director: "Fernando Meirelles",
-        poster: "https://upload.wikimedia.org/wikipedia/en/thumb/1/10/CidadedeDeus.jpg/250px-CidadedeDeus.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
-        note: "A gripping tale of crime and survival in the favelas of Rio de Janeiro.",
-      },
-      {
-        title: "Le Mandat",
-        director: "Ousmane Sembène",
-        poster: "https://www.splendor-films.com/images/stories/flexicontent/l_affiche_le-mandat.jpg",
-        note: "A satirical look at bureaucracy and corruption in post-colonial Africa.",
-      },
-      {
-        title: "Inside Out",
-        director: "Pete Docter, Kemp Powers",
-        poster: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREhw4XEJpuIFAWP0GvixNMzUbMDw0kzMFQi78EsPgxR81BG2AnRF0VMSY&s=10",
-        note: "A creative exploration of emotions and personal growth.",
+        title: "Movie Title 4",
+        director: "Director Name",
+        poster: "https://example.com/poster4.jpg",
+        note: "Short note about the movie.",
       },
     ],
 
     youtubeChannels: [
       {
-        name: "3Blue1Brown",
-        logo: "https://yt3.googleusercontent.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Mathematics explained with stunning visuals and intuitive storytelling.",
-        url: "https://www.youtube.com/@3blue1brown",
+        name: "Channel Name 1",
+        logo: "https://example.com/logo1.jpg",
+        description: "Short description of the channel.",
+        url: "https://www.youtube.com/@channel1",
       },
       {
-        name: "Arte",
-        logo: "https://yt3.googleusercontent.com/JvG9t1fNgirmoEWieadI9gz5wm0889z8ULzCF959u1FrDykh8LJUO9BjEGUg1k_xDOZWFNb3uQ=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "High-quality documentaries on science, culture, and society.",
-        url: "https://www.youtube.com/@Arte",
+        name: "Channel Name 2",
+        logo: "https://example.com/logo2.jpg",
+        description: "Short description of the channel.",
+        url: "https://www.youtube.com/@channel2",
       },
       {
-        name: "Ted-Ed",
-        logo: "https://yt3.googleusercontent.com/PKUi-Lc3VFjUfsIhjK3n-FJDNBf-XQLdg4G4bv4fPFF96D3MVnkbub9ePpLoWdmdFgl5I1Zd=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "High-quality educational content on a wide range of topics.",
-        url: "https://www.youtube.com/@TedEd",
+        name: "Channel Name 3",
+        logo: "https://example.com/logo3.jpg",
+        description: "Short description of the channel.",
+        url: "https://www.youtube.com/@channel3",
       },
       {
-        name: "Coran de mon cœur",
-        logo: "https://yt3.googleusercontent.com/7D_pNsikRRNWH10vUalpd-Awdn5v4d43PGfHH5cCE9D_-_BV6xb-7jojZwUXTGvLdjhlugAsvw=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "Beautiful reflections on Quran and Prophet's teachings.",
-        url: "https://www.youtube.com/@Corandemoncœur",
-      },
-      {
-        name: "Rabbit Hole",
-        logo: "https://yt3.googleusercontent.com/L3Twb25UBCaXaiI84eh_Jh2sjT_dmoYBN2XBTZ49GumTjQatJbbJJWxvuNdOzOcni8V5eeNr=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "In-depth explorations of internet culture, technology, and society.",
-        url: "https://www.youtube.com/@RabbitHole",
-      },
-      {
-        name: "Mosquée Mirail-Toulouse",
-        logo: "https://yt3.googleusercontent.com/9NbbAXZKMP4e2MyX7x028HP61dhJowxXVKYJ2vwvpSsJ_-9kGAspaWCTBirykzwhE6tMxcCE4w=s176-c-k-c0x00ffffff-no-rj-mo",
-        description: "A vibrant community space for spiritual reflection and learning.",
-        url: "https://www.youtube.com/@MosqueeMirailToulouse",
+        name: "Channel Name 4",
+        logo: "https://example.com/logo4.jpg",
+        description: "Short description of the channel.",
+        url: "https://www.youtube.com/@channel4",
       },
     ],
 
     photos: [
       {
-        src: "https://i.pinimg.com/736x/53/8d/93/538d9300516390ca63f4807ad11c1870.jpg",
-        caption: "western corniche of Dakar",
+        src: "https://example.com/photo1.jpg",
+        caption: "Photo caption 1",
       },
       {
-        src: "https://i.pinimg.com/736x/5d/4a/4d/5d4a4d7d55b7fe3094a2271867341202.jpg",
-        caption: "surroundings of the vdn",
+        src: "https://example.com/photo2.jpg",
+        caption: "Photo caption 2",
       },
       {
-        src: "https://i.pinimg.com/736x/8d/b3/cf/8db3cf0e63fee3d5169070bd873b96ff.jpg",
-        caption: "southern island of Ndar",
+        src: "https://example.com/photo3.jpg",
+        caption: "Photo caption 3",
       },
       {
-        src: "https://i.pinimg.com/736x/d4/06/82/d40682953c7fb271db4feba97fd2ee9e.jpg",
-        caption: "island of Ndar",
+        src: "https://example.com/photo4.jpg",
+        caption: "Photo caption 4",
       },
     ],
   },
